@@ -1,0 +1,89 @@
+{
+  "experiment": "E5b",
+  "phase": "train",
+  "epochs": 15,
+  "amp": true,
+  "initialization": {
+    "encoder_sha256": "c6fc025cae67cee295fa18eff0998f3ae5f0e7a7d662ca38ab7be77ad49665c9",
+    "decoder_sha256": "1a2934757d0fed7c34a33ddc43fead903592d3bb63032f6ff59953e458fb4d10",
+    "imagenet": {
+      "weights": "IMAGENET1K_V1",
+      "source_url": "https://download.pytorch.org/models/resnet18-f37072fd.pth",
+      "file_sha256": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+      "encoder_tensors_verified": 100
+    }
+  },
+  "resumed_from": null,
+  "root": "data\\raw\\KolektorSDD2",
+  "manifest": "artifacts\\data\\split_manifest.csv",
+  "integrity_seconds": 9.282460999999785,
+  "trainable_parameters": 14241713,
+  "encoder_parameters": 11176512,
+  "decoder_parameters": 3065201,
+  "environment": {
+    "torch": "2.9.1+cu128",
+    "torchvision": "0.24.1+cu128",
+    "cuda": "12.8",
+    "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU"
+  },
+  "training": {
+    "architecture": "resnet18_unet",
+    "encoder_initialization": "IMAGENET1K_V1",
+    "seed": 42,
+    "batch_size": 2,
+    "device": "cuda",
+    "amp": true,
+    "amp_dtype": "bfloat16",
+    "num_workers": 0,
+    "augmentations": {
+      "method": "native_photometric_pcg64_v1",
+      "seed": 42,
+      "clean_probability": 0.5,
+      "ranges": {
+        "noise": [
+          0.0,
+          25.0
+        ],
+        "blur": [
+          0.0,
+          2.0
+        ],
+        "brightness": [
+          0.6,
+          1.4
+        ],
+        "contrast": [
+          0.5,
+          1.5
+        ]
+      }
+    },
+    "optimizer": "AdamW",
+    "loss": "masked_BCEWithLogits",
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "cpu_threads": 2,
+    "memory_format": "channels_last",
+    "cudnn_deterministic": true,
+    "cudnn_benchmark": false,
+    "batch_norm": "train_running_stats_and_affine; eval_running_stats",
+    "normalization": {
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "padding_rgb": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "manifest_sha256": "31d51c549418c57446ba01e5bc96cf5874f199a3df0369df46dbfaab1e86037e"
+  }
+}

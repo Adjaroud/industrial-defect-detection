@@ -1,0 +1,2087 @@
+{
+  "training": {
+    "loss": 0.048855758810340294,
+    "seconds": 116.06016530003399,
+    "batches": 933,
+    "mean_batch_ms": 124.39453043948234,
+    "median_batch_ms": 123.53179999627173,
+    "p95_batch_ms": 130.58502001222223,
+    "peak_allocated_mib": 583.23974609375,
+    "peak_reserved_mib": 654.0,
+    "order_sha256": "7270ea5e3abb7cfad018998f546bf845ff50baa0468307ae548f25e31cb8907a"
+  },
+  "validation_ids": [
+    "11808",
+    "11810"
+  ],
+  "nonfinite_parameters_or_buffers": [],
+  "bfloat16_supported": true,
+  "modes": {
+    "torch.float16": {
+      "loss": null,
+      "bad_logits_inside_valid": 147840,
+      "first_nonfinite": [
+        {
+          "module": "decoder.blocks.0.0",
+          "input": false,
+          "dtype": "torch.float16",
+          "bad": 3,
+          "max_abs": 65344.0
+        },
+        {
+          "module": "decoder.blocks.0.1",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 64512,
+          "max_abs": 13.692774772644043
+        },
+        {
+          "module": "decoder.blocks.0.2",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 64512,
+          "max_abs": 13.692774772644043
+        },
+        {
+          "module": "decoder.blocks.0.3",
+          "input": false,
+          "dtype": "torch.float16",
+          "bad": 172032,
+          "max_abs": 237.375
+        }
+      ],
+      "stages": [
+        {
+          "module": "encoder.conv1",
+          "input": false,
+          "dtype": "torch.float16",
+          "bad": 0,
+          "max_abs": 7.94140625
+        },
+        {
+          "module": "encoder.bn1",
+          "input": false,
+          "dtype": "torch.float16",
+          "bad": 0,
+          "max_abs": 15.4453125
+        },
+        {
+          "module": "encoder.relu",
+          "input": false,
+          "dtype": "torch.float16",
+          "bad": 0,
+          "max_abs": 14.796875
+        },
+        {
+          "module": "encoder.maxpool",
+          "input": false,
+          "dtype": "torch.float16",
+          "bad": 0,
+          "max_abs": 14.796875
+        },
+        {
+          "module": "encoder.layer1.0.conv1",
+          "input": false,
+          "dtype": "torch.float16",
+          "bad": 0,
+          "max_abs": 94.1875
+        },
+        {
+          "module": "encoder.layer1.0.bn1",
+          "input": false,
+          "dtype": "torch.float16",
+          "bad": 0,
+          "max_abs": 28.90625
+        },
+        {
+          "module": "encoder.layer1.0.relu",
+          "input": false,
+          "dtype": "torch.float16",
+          "bad": 0,
+          "max_abs": 28.90625
+        },
+        {
+          "module": "encoder.layer1.0.conv2",
+          "input": false,
+          "dtype": "torch.float16",
+          "bad": 0,
+          "max_abs": 105.625
+        },
+        {
+          "module": "encoder.layer1.0.bn2",
+          "input": false,
+          "dtype": "torch.float16",
+          "bad": 0,
+          "max_abs": 32.21875
+        },
+        {
+          "module": "encoder.layer1.0.relu",
+          "input": false,
+          "dtype": "torch.float16",
+          "bad": 0,
+          "max_abs": 32.21875
+        },
+        {
+          "module": "encoder.layer1.1.conv1",
+          "input": false,
+          "dtype": "torch.float16",
+          "bad": 0,
+          "max_abs": 177.5
+        },
+        {
+          "module": "encoder.layer1.1.bn1",
+          "input": false,
+          "dtype": "torch.float16",
+          "bad": 0,
+          "max_abs": 28.65625
+        },
+        {
+          "module": "encoder.layer1.1.relu",
+          "input": false,
+          "dtype": "torch.float16",
+          "bad": 0,
+          "max_abs": 28.65625
+        },
+        {
+          "module": "encoder.layer1.1.conv2",
+          "input": false,
+          "dtype": "torch.float16",
+          "bad": 0,
+          "max_abs": 194.125
+        },
+        {
+          "module": "encoder.layer1.1.bn2",
+          "input": false,
+          "dtype": "torch.float16",
+          "bad": 0,
+          "max_abs": 41.09375
+        },
+        {
+          "module": "encoder.layer1.1.relu",
+          "input": false,
+          "dtype": "torch.float16",
+          "bad": 0,
+          "max_abs": 58.84375
+        },
+        {
+          "module": "encoder.layer2.0.conv1",
+          "input": false,
+          "dtype": "torch.float16",
+          "bad": 0,
+          "max_abs": 390.0
+        },
+        {
+          "module": "encoder.layer2.0.bn1",
+          "input": false,
+          "dtype": "torch.float16",
+          "bad": 0,
+          "max_abs": 35.625
+        },
+        {
+          "module": "encoder.layer2.0.relu",
+          "input": false,
+          "dtype": "torch.float16",
+          "bad": 0,
+          "max_abs": 35.625
+        },
+        {
+          "module": "encoder.layer2.0.conv2",
+          "input": false,
+          "dtype": "torch.float16",
+          "bad": 0,
+          "max_abs": 381.25
+        },
+        {
+          "module": "encoder.layer2.0.bn2",
+          "input": false,
+          "dtype": "torch.float16",
+          "bad": 0,
+          "max_abs": 39.4375
+        },
+        {
+          "module": "encoder.layer2.0.downsample.0",
+          "input": false,
+          "dtype": "torch.float16",
+          "bad": 0,
+          "max_abs": 88.9375
+        },
+        {
+          "module": "encoder.layer2.0.downsample.1",
+          "input": false,
+          "dtype": "torch.float16",
+          "bad": 0,
+          "max_abs": 42.96875
+        },
+        {
+          "module": "encoder.layer2.0.relu",
+          "input": false,
+          "dtype": "torch.float16",
+          "bad": 0,
+          "max_abs": 73.125
+        },
+        {
+          "module": "encoder.layer2.1.conv1",
+          "input": false,
+          "dtype": "torch.float16",
+          "bad": 0,
+          "max_abs": 436.5
+        },
+        {
+          "module": "encoder.layer2.1.bn1",
+          "input": false,
+          "dtype": "torch.float16",
+          "bad": 0,
+          "max_abs": 66.8125
+        },
+        {
+          "module": "encoder.layer2.1.relu",
+          "input": false,
+          "dtype": "torch.float16",
+          "bad": 0,
+          "max_abs": 57.75
+        },
+        {
+          "module": "encoder.layer2.1.conv2",
+          "input": false,
+          "dtype": "torch.float16",
+          "bad": 0,
+          "max_abs": 365.75
+        },
+        {
+          "module": "encoder.layer2.1.bn2",
+          "input": false,
+          "dtype": "torch.float16",
+          "bad": 0,
+          "max_abs": 63.40625
+        },
+        {
+          "module": "encoder.layer2.1.relu",
+          "input": false,
+          "dtype": "torch.float16",
+          "bad": 0,
+          "max_abs": 113.0
+        },
+        {
+          "module": "encoder.layer3.0.conv1",
+          "input": false,
+          "dtype": "torch.float16",
+          "bad": 0,
+          "max_abs": 706.0
+        },
+        {
+          "module": "encoder.layer3.0.bn1",
+          "input": false,
+          "dtype": "torch.float16",
+          "bad": 0,
+          "max_abs": 62.375
+        },
+        {
+          "module": "encoder.layer3.0.relu",
+          "input": false,
+          "dtype": "torch.float16",
+          "bad": 0,
+          "max_abs": 62.375
+        },
+        {
+          "module": "encoder.layer3.0.conv2",
+          "input": false,
+          "dtype": "torch.float16",
+          "bad": 0,
+          "max_abs": 765.5
+        },
+        {
+          "module": "encoder.layer3.0.bn2",
+          "input": false,
+          "dtype": "torch.float16",
+          "bad": 0,
+          "max_abs": 64.375
+        },
+        {
+          "module": "encoder.layer3.0.downsample.0",
+          "input": false,
+          "dtype": "torch.float16",
+          "bad": 0,
+          "max_abs": 154.5
+        },
+        {
+          "module": "encoder.layer3.0.downsample.1",
+          "input": false,
+          "dtype": "torch.float16",
+          "bad": 0,
+          "max_abs": 64.375
+        },
+        {
+          "module": "encoder.layer3.0.relu",
+          "input": false,
+          "dtype": "torch.float16",
+          "bad": 0,
+          "max_abs": 117.625
+        },
+        {
+          "module": "encoder.layer3.1.conv1",
+          "input": false,
+          "dtype": "torch.float16",
+          "bad": 0,
+          "max_abs": 1560.0
+        },
+        {
+          "module": "encoder.layer3.1.bn1",
+          "input": false,
+          "dtype": "torch.float16",
+          "bad": 0,
+          "max_abs": 88.6875
+        },
+        {
+          "module": "encoder.layer3.1.relu",
+          "input": false,
+          "dtype": "torch.float16",
+          "bad": 0,
+          "max_abs": 86.5625
+        },
+        {
+          "module": "encoder.layer3.1.conv2",
+          "input": false,
+          "dtype": "torch.float16",
+          "bad": 0,
+          "max_abs": 1282.0
+        },
+        {
+          "module": "encoder.layer3.1.bn2",
+          "input": false,
+          "dtype": "torch.float16",
+          "bad": 0,
+          "max_abs": 95.5625
+        },
+        {
+          "module": "encoder.layer3.1.relu",
+          "input": false,
+          "dtype": "torch.float16",
+          "bad": 0,
+          "max_abs": 167.5
+        },
+        {
+          "module": "encoder.layer4.0.conv1",
+          "input": false,
+          "dtype": "torch.float16",
+          "bad": 0,
+          "max_abs": 2430.0
+        },
+        {
+          "module": "encoder.layer4.0.bn1",
+          "input": false,
+          "dtype": "torch.float16",
+          "bad": 0,
+          "max_abs": 100.8125
+        },
+        {
+          "module": "encoder.layer4.0.relu",
+          "input": false,
+          "dtype": "torch.float16",
+          "bad": 0,
+          "max_abs": 100.625
+        },
+        {
+          "module": "encoder.layer4.0.conv2",
+          "input": false,
+          "dtype": "torch.float16",
+          "bad": 0,
+          "max_abs": 1941.0
+        },
+        {
+          "module": "encoder.layer4.0.bn2",
+          "input": false,
+          "dtype": "torch.float16",
+          "bad": 0,
+          "max_abs": 149.5
+        },
+        {
+          "module": "encoder.layer4.0.downsample.0",
+          "input": false,
+          "dtype": "torch.float16",
+          "bad": 0,
+          "max_abs": 610.0
+        },
+        {
+          "module": "encoder.layer4.0.downsample.1",
+          "input": false,
+          "dtype": "torch.float16",
+          "bad": 0,
+          "max_abs": 122.6875
+        },
+        {
+          "module": "encoder.layer4.0.relu",
+          "input": false,
+          "dtype": "torch.float16",
+          "bad": 0,
+          "max_abs": 163.0
+        },
+        {
+          "module": "encoder.layer4.1.conv1",
+          "input": false,
+          "dtype": "torch.float16",
+          "bad": 0,
+          "max_abs": 2874.0
+        },
+        {
+          "module": "encoder.layer4.1.bn1",
+          "input": false,
+          "dtype": "torch.float16",
+          "bad": 0,
+          "max_abs": 111.5
+        },
+        {
+          "module": "encoder.layer4.1.relu",
+          "input": true,
+          "dtype": "torch.float16",
+          "bad": 0,
+          "max_abs": 111.5
+        },
+        {
+          "module": "encoder.layer4.1.relu",
+          "input": false,
+          "dtype": "torch.float16",
+          "bad": 0,
+          "max_abs": 102.9375
+        },
+        {
+          "module": "encoder.layer4.1.conv2",
+          "input": false,
+          "dtype": "torch.float16",
+          "bad": 0,
+          "max_abs": 2088.0
+        },
+        {
+          "module": "encoder.layer4.1.bn2",
+          "input": false,
+          "dtype": "torch.float16",
+          "bad": 0,
+          "max_abs": 82.0625
+        },
+        {
+          "module": "encoder.layer4.1.relu",
+          "input": true,
+          "dtype": "torch.float16",
+          "bad": 0,
+          "max_abs": 180.25
+        },
+        {
+          "module": "encoder.layer4.1.relu",
+          "input": false,
+          "dtype": "torch.float16",
+          "bad": 0,
+          "max_abs": 180.25
+        },
+        {
+          "module": "decoder.upconvs.0",
+          "input": false,
+          "dtype": "torch.float16",
+          "bad": 0,
+          "max_abs": 1377.0
+        },
+        {
+          "module": "decoder.blocks.0.0",
+          "input": false,
+          "dtype": "torch.float16",
+          "bad": 3,
+          "max_abs": 65344.0
+        },
+        {
+          "module": "decoder.blocks.0.1",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 64512,
+          "max_abs": 13.692774772644043
+        },
+        {
+          "module": "decoder.blocks.0.2",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 64512,
+          "max_abs": 13.692774772644043
+        },
+        {
+          "module": "decoder.blocks.0.3",
+          "input": false,
+          "dtype": "torch.float16",
+          "bad": 172032,
+          "max_abs": 237.375
+        },
+        {
+          "module": "decoder.blocks.0.4",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 172032,
+          "max_abs": 13.03891658782959
+        },
+        {
+          "module": "decoder.blocks.0.5",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 172032,
+          "max_abs": 13.03891658782959
+        },
+        {
+          "module": "decoder.upconvs.1",
+          "input": false,
+          "dtype": "torch.float16",
+          "bad": 344064,
+          "max_abs": 31.203125
+        },
+        {
+          "module": "decoder.blocks.1.0",
+          "input": false,
+          "dtype": "torch.float16",
+          "bad": 344064,
+          "max_abs": 975.5
+        },
+        {
+          "module": "decoder.blocks.1.1",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 344064,
+          "max_abs": 13.865947723388672
+        },
+        {
+          "module": "decoder.blocks.1.2",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 344064,
+          "max_abs": 13.865947723388672
+        },
+        {
+          "module": "decoder.blocks.1.3",
+          "input": false,
+          "dtype": "torch.float16",
+          "bad": 344064,
+          "max_abs": 289.25
+        },
+        {
+          "module": "decoder.blocks.1.4",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 344064,
+          "max_abs": 11.094467163085938
+        },
+        {
+          "module": "decoder.blocks.1.5",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 344064,
+          "max_abs": 5.947123050689697
+        },
+        {
+          "module": "decoder.upconvs.2",
+          "input": false,
+          "dtype": "torch.float16",
+          "bad": 688128,
+          "max_abs": 1.4072265625
+        },
+        {
+          "module": "decoder.blocks.2.0",
+          "input": false,
+          "dtype": "torch.float16",
+          "bad": 688128,
+          "max_abs": 67.8125
+        },
+        {
+          "module": "decoder.blocks.2.1",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 688128,
+          "max_abs": 6.155277252197266
+        },
+        {
+          "module": "decoder.blocks.2.2",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 688128,
+          "max_abs": 5.5736517906188965
+        },
+        {
+          "module": "decoder.blocks.2.3",
+          "input": false,
+          "dtype": "torch.float16",
+          "bad": 688128,
+          "max_abs": 12.640625
+        },
+        {
+          "module": "decoder.blocks.2.4",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 688128,
+          "max_abs": 7.950910568237305
+        },
+        {
+          "module": "decoder.blocks.2.5",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 688128,
+          "max_abs": 7.950910568237305
+        },
+        {
+          "module": "decoder.upconvs.3",
+          "input": false,
+          "dtype": "torch.float16",
+          "bad": 1376256,
+          "max_abs": 4.6953125
+        },
+        {
+          "module": "decoder.blocks.3.0",
+          "input": false,
+          "dtype": "torch.float16",
+          "bad": 1376256,
+          "max_abs": 23.125
+        },
+        {
+          "module": "decoder.blocks.3.1",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 1376256,
+          "max_abs": 6.469639301300049
+        },
+        {
+          "module": "decoder.blocks.3.2",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 1376256,
+          "max_abs": 6.469639301300049
+        },
+        {
+          "module": "decoder.blocks.3.3",
+          "input": false,
+          "dtype": "torch.float16",
+          "bad": 1376256,
+          "max_abs": 8.3828125
+        },
+        {
+          "module": "decoder.blocks.3.4",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 1376256,
+          "max_abs": 4.925651550292969
+        },
+        {
+          "module": "decoder.blocks.3.5",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 1376256,
+          "max_abs": 4.925651550292969
+        },
+        {
+          "module": "decoder.upconvs.4",
+          "input": false,
+          "dtype": "torch.float16",
+          "bad": 2752512,
+          "max_abs": 1.3271484375
+        },
+        {
+          "module": "decoder.blocks.4.0",
+          "input": false,
+          "dtype": "torch.float16",
+          "bad": 2752512,
+          "max_abs": 3.751953125
+        },
+        {
+          "module": "decoder.blocks.4.1",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 2752512,
+          "max_abs": 2.348018169403076
+        },
+        {
+          "module": "decoder.blocks.4.2",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 2752512,
+          "max_abs": 2.348018169403076
+        },
+        {
+          "module": "decoder.blocks.4.3",
+          "input": false,
+          "dtype": "torch.float16",
+          "bad": 2752512,
+          "max_abs": 2.6484375
+        },
+        {
+          "module": "decoder.blocks.4.4",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 2752512,
+          "max_abs": 3.265815019607544
+        },
+        {
+          "module": "decoder.blocks.4.5",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 2752512,
+          "max_abs": 3.265815019607544
+        },
+        {
+          "module": "decoder.output",
+          "input": false,
+          "dtype": "torch.float16",
+          "bad": 172032,
+          "max_abs": 6.82421875
+        }
+      ]
+    },
+    "torch.bfloat16": {
+      "loss": 0.1165941059589386,
+      "bad_logits_inside_valid": 0,
+      "first_nonfinite": [],
+      "stages": [
+        {
+          "module": "encoder.conv1",
+          "input": false,
+          "dtype": "torch.bfloat16",
+          "bad": 0,
+          "max_abs": 7.9375
+        },
+        {
+          "module": "encoder.bn1",
+          "input": false,
+          "dtype": "torch.bfloat16",
+          "bad": 0,
+          "max_abs": 15.4375
+        },
+        {
+          "module": "encoder.relu",
+          "input": false,
+          "dtype": "torch.bfloat16",
+          "bad": 0,
+          "max_abs": 14.75
+        },
+        {
+          "module": "encoder.maxpool",
+          "input": false,
+          "dtype": "torch.bfloat16",
+          "bad": 0,
+          "max_abs": 14.75
+        },
+        {
+          "module": "encoder.layer1.0.conv1",
+          "input": false,
+          "dtype": "torch.bfloat16",
+          "bad": 0,
+          "max_abs": 94.5
+        },
+        {
+          "module": "encoder.layer1.0.bn1",
+          "input": false,
+          "dtype": "torch.bfloat16",
+          "bad": 0,
+          "max_abs": 28.875
+        },
+        {
+          "module": "encoder.layer1.0.relu",
+          "input": false,
+          "dtype": "torch.bfloat16",
+          "bad": 0,
+          "max_abs": 28.875
+        },
+        {
+          "module": "encoder.layer1.0.conv2",
+          "input": false,
+          "dtype": "torch.bfloat16",
+          "bad": 0,
+          "max_abs": 105.5
+        },
+        {
+          "module": "encoder.layer1.0.bn2",
+          "input": false,
+          "dtype": "torch.bfloat16",
+          "bad": 0,
+          "max_abs": 32.25
+        },
+        {
+          "module": "encoder.layer1.0.relu",
+          "input": false,
+          "dtype": "torch.bfloat16",
+          "bad": 0,
+          "max_abs": 32.25
+        },
+        {
+          "module": "encoder.layer1.1.conv1",
+          "input": false,
+          "dtype": "torch.bfloat16",
+          "bad": 0,
+          "max_abs": 178.0
+        },
+        {
+          "module": "encoder.layer1.1.bn1",
+          "input": false,
+          "dtype": "torch.bfloat16",
+          "bad": 0,
+          "max_abs": 28.75
+        },
+        {
+          "module": "encoder.layer1.1.relu",
+          "input": false,
+          "dtype": "torch.bfloat16",
+          "bad": 0,
+          "max_abs": 28.75
+        },
+        {
+          "module": "encoder.layer1.1.conv2",
+          "input": false,
+          "dtype": "torch.bfloat16",
+          "bad": 0,
+          "max_abs": 194.0
+        },
+        {
+          "module": "encoder.layer1.1.bn2",
+          "input": false,
+          "dtype": "torch.bfloat16",
+          "bad": 0,
+          "max_abs": 41.25
+        },
+        {
+          "module": "encoder.layer1.1.relu",
+          "input": false,
+          "dtype": "torch.bfloat16",
+          "bad": 0,
+          "max_abs": 59.0
+        },
+        {
+          "module": "encoder.layer2.0.conv1",
+          "input": false,
+          "dtype": "torch.bfloat16",
+          "bad": 0,
+          "max_abs": 390.0
+        },
+        {
+          "module": "encoder.layer2.0.bn1",
+          "input": false,
+          "dtype": "torch.bfloat16",
+          "bad": 0,
+          "max_abs": 35.75
+        },
+        {
+          "module": "encoder.layer2.0.relu",
+          "input": false,
+          "dtype": "torch.bfloat16",
+          "bad": 0,
+          "max_abs": 35.75
+        },
+        {
+          "module": "encoder.layer2.0.conv2",
+          "input": false,
+          "dtype": "torch.bfloat16",
+          "bad": 0,
+          "max_abs": 382.0
+        },
+        {
+          "module": "encoder.layer2.0.bn2",
+          "input": false,
+          "dtype": "torch.bfloat16",
+          "bad": 0,
+          "max_abs": 39.5
+        },
+        {
+          "module": "encoder.layer2.0.downsample.0",
+          "input": false,
+          "dtype": "torch.bfloat16",
+          "bad": 0,
+          "max_abs": 89.0
+        },
+        {
+          "module": "encoder.layer2.0.downsample.1",
+          "input": false,
+          "dtype": "torch.bfloat16",
+          "bad": 0,
+          "max_abs": 43.0
+        },
+        {
+          "module": "encoder.layer2.0.relu",
+          "input": false,
+          "dtype": "torch.bfloat16",
+          "bad": 0,
+          "max_abs": 73.0
+        },
+        {
+          "module": "encoder.layer2.1.conv1",
+          "input": false,
+          "dtype": "torch.bfloat16",
+          "bad": 0,
+          "max_abs": 436.0
+        },
+        {
+          "module": "encoder.layer2.1.bn1",
+          "input": false,
+          "dtype": "torch.bfloat16",
+          "bad": 0,
+          "max_abs": 67.0
+        },
+        {
+          "module": "encoder.layer2.1.relu",
+          "input": false,
+          "dtype": "torch.bfloat16",
+          "bad": 0,
+          "max_abs": 57.75
+        },
+        {
+          "module": "encoder.layer2.1.conv2",
+          "input": false,
+          "dtype": "torch.bfloat16",
+          "bad": 0,
+          "max_abs": 366.0
+        },
+        {
+          "module": "encoder.layer2.1.bn2",
+          "input": false,
+          "dtype": "torch.bfloat16",
+          "bad": 0,
+          "max_abs": 63.25
+        },
+        {
+          "module": "encoder.layer2.1.relu",
+          "input": false,
+          "dtype": "torch.bfloat16",
+          "bad": 0,
+          "max_abs": 113.0
+        },
+        {
+          "module": "encoder.layer3.0.conv1",
+          "input": false,
+          "dtype": "torch.bfloat16",
+          "bad": 0,
+          "max_abs": 704.0
+        },
+        {
+          "module": "encoder.layer3.0.bn1",
+          "input": false,
+          "dtype": "torch.bfloat16",
+          "bad": 0,
+          "max_abs": 62.5
+        },
+        {
+          "module": "encoder.layer3.0.relu",
+          "input": false,
+          "dtype": "torch.bfloat16",
+          "bad": 0,
+          "max_abs": 62.5
+        },
+        {
+          "module": "encoder.layer3.0.conv2",
+          "input": false,
+          "dtype": "torch.bfloat16",
+          "bad": 0,
+          "max_abs": 764.0
+        },
+        {
+          "module": "encoder.layer3.0.bn2",
+          "input": false,
+          "dtype": "torch.bfloat16",
+          "bad": 0,
+          "max_abs": 64.5
+        },
+        {
+          "module": "encoder.layer3.0.downsample.0",
+          "input": false,
+          "dtype": "torch.bfloat16",
+          "bad": 0,
+          "max_abs": 155.0
+        },
+        {
+          "module": "encoder.layer3.0.downsample.1",
+          "input": false,
+          "dtype": "torch.bfloat16",
+          "bad": 0,
+          "max_abs": 64.5
+        },
+        {
+          "module": "encoder.layer3.0.relu",
+          "input": false,
+          "dtype": "torch.bfloat16",
+          "bad": 0,
+          "max_abs": 118.0
+        },
+        {
+          "module": "encoder.layer3.1.conv1",
+          "input": false,
+          "dtype": "torch.bfloat16",
+          "bad": 0,
+          "max_abs": 1560.0
+        },
+        {
+          "module": "encoder.layer3.1.bn1",
+          "input": false,
+          "dtype": "torch.bfloat16",
+          "bad": 0,
+          "max_abs": 89.0
+        },
+        {
+          "module": "encoder.layer3.1.relu",
+          "input": false,
+          "dtype": "torch.bfloat16",
+          "bad": 0,
+          "max_abs": 86.5
+        },
+        {
+          "module": "encoder.layer3.1.conv2",
+          "input": false,
+          "dtype": "torch.bfloat16",
+          "bad": 0,
+          "max_abs": 1280.0
+        },
+        {
+          "module": "encoder.layer3.1.bn2",
+          "input": false,
+          "dtype": "torch.bfloat16",
+          "bad": 0,
+          "max_abs": 95.5
+        },
+        {
+          "module": "encoder.layer3.1.relu",
+          "input": false,
+          "dtype": "torch.bfloat16",
+          "bad": 0,
+          "max_abs": 168.0
+        },
+        {
+          "module": "encoder.layer4.0.conv1",
+          "input": false,
+          "dtype": "torch.bfloat16",
+          "bad": 0,
+          "max_abs": 2432.0
+        },
+        {
+          "module": "encoder.layer4.0.bn1",
+          "input": false,
+          "dtype": "torch.bfloat16",
+          "bad": 0,
+          "max_abs": 101.0
+        },
+        {
+          "module": "encoder.layer4.0.relu",
+          "input": false,
+          "dtype": "torch.bfloat16",
+          "bad": 0,
+          "max_abs": 101.0
+        },
+        {
+          "module": "encoder.layer4.0.conv2",
+          "input": false,
+          "dtype": "torch.bfloat16",
+          "bad": 0,
+          "max_abs": 1944.0
+        },
+        {
+          "module": "encoder.layer4.0.bn2",
+          "input": false,
+          "dtype": "torch.bfloat16",
+          "bad": 0,
+          "max_abs": 150.0
+        },
+        {
+          "module": "encoder.layer4.0.downsample.0",
+          "input": false,
+          "dtype": "torch.bfloat16",
+          "bad": 0,
+          "max_abs": 608.0
+        },
+        {
+          "module": "encoder.layer4.0.downsample.1",
+          "input": false,
+          "dtype": "torch.bfloat16",
+          "bad": 0,
+          "max_abs": 122.5
+        },
+        {
+          "module": "encoder.layer4.0.relu",
+          "input": false,
+          "dtype": "torch.bfloat16",
+          "bad": 0,
+          "max_abs": 163.0
+        },
+        {
+          "module": "encoder.layer4.1.conv1",
+          "input": false,
+          "dtype": "torch.bfloat16",
+          "bad": 0,
+          "max_abs": 2880.0
+        },
+        {
+          "module": "encoder.layer4.1.bn1",
+          "input": false,
+          "dtype": "torch.bfloat16",
+          "bad": 0,
+          "max_abs": 111.5
+        },
+        {
+          "module": "encoder.layer4.1.relu",
+          "input": true,
+          "dtype": "torch.bfloat16",
+          "bad": 0,
+          "max_abs": 111.5
+        },
+        {
+          "module": "encoder.layer4.1.relu",
+          "input": false,
+          "dtype": "torch.bfloat16",
+          "bad": 0,
+          "max_abs": 103.0
+        },
+        {
+          "module": "encoder.layer4.1.conv2",
+          "input": false,
+          "dtype": "torch.bfloat16",
+          "bad": 0,
+          "max_abs": 2080.0
+        },
+        {
+          "module": "encoder.layer4.1.bn2",
+          "input": false,
+          "dtype": "torch.bfloat16",
+          "bad": 0,
+          "max_abs": 82.0
+        },
+        {
+          "module": "encoder.layer4.1.relu",
+          "input": true,
+          "dtype": "torch.bfloat16",
+          "bad": 0,
+          "max_abs": 180.0
+        },
+        {
+          "module": "encoder.layer4.1.relu",
+          "input": false,
+          "dtype": "torch.bfloat16",
+          "bad": 0,
+          "max_abs": 180.0
+        },
+        {
+          "module": "decoder.upconvs.0",
+          "input": false,
+          "dtype": "torch.bfloat16",
+          "bad": 0,
+          "max_abs": 1376.0
+        },
+        {
+          "module": "decoder.blocks.0.0",
+          "input": false,
+          "dtype": "torch.bfloat16",
+          "bad": 0,
+          "max_abs": 67584.0
+        },
+        {
+          "module": "decoder.blocks.0.1",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 13.706499099731445
+        },
+        {
+          "module": "decoder.blocks.0.2",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 13.706499099731445
+        },
+        {
+          "module": "decoder.blocks.0.3",
+          "input": false,
+          "dtype": "torch.bfloat16",
+          "bad": 0,
+          "max_abs": 310.0
+        },
+        {
+          "module": "decoder.blocks.0.4",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 15.688163757324219
+        },
+        {
+          "module": "decoder.blocks.0.5",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 15.688163757324219
+        },
+        {
+          "module": "decoder.upconvs.1",
+          "input": false,
+          "dtype": "torch.bfloat16",
+          "bad": 0,
+          "max_abs": 38.5
+        },
+        {
+          "module": "decoder.blocks.1.0",
+          "input": false,
+          "dtype": "torch.bfloat16",
+          "bad": 0,
+          "max_abs": 1336.0
+        },
+        {
+          "module": "decoder.blocks.1.1",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 17.42642593383789
+        },
+        {
+          "module": "decoder.blocks.1.2",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 17.42642593383789
+        },
+        {
+          "module": "decoder.blocks.1.3",
+          "input": false,
+          "dtype": "torch.bfloat16",
+          "bad": 0,
+          "max_abs": 352.0
+        },
+        {
+          "module": "decoder.blocks.1.4",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 13.145369529724121
+        },
+        {
+          "module": "decoder.blocks.1.5",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 6.666724681854248
+        },
+        {
+          "module": "decoder.upconvs.2",
+          "input": false,
+          "dtype": "torch.bfloat16",
+          "bad": 0,
+          "max_abs": 1.6328125
+        },
+        {
+          "module": "decoder.blocks.2.0",
+          "input": false,
+          "dtype": "torch.bfloat16",
+          "bad": 0,
+          "max_abs": 434.0
+        },
+        {
+          "module": "decoder.blocks.2.1",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 25.1372127532959
+        },
+        {
+          "module": "decoder.blocks.2.2",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 23.937414169311523
+        },
+        {
+          "module": "decoder.blocks.2.3",
+          "input": false,
+          "dtype": "torch.bfloat16",
+          "bad": 0,
+          "max_abs": 55.0
+        },
+        {
+          "module": "decoder.blocks.2.4",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 33.245567321777344
+        },
+        {
+          "module": "decoder.blocks.2.5",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 33.245567321777344
+        },
+        {
+          "module": "decoder.upconvs.3",
+          "input": false,
+          "dtype": "torch.bfloat16",
+          "bad": 0,
+          "max_abs": 20.625
+        },
+        {
+          "module": "decoder.blocks.3.0",
+          "input": false,
+          "dtype": "torch.bfloat16",
+          "bad": 0,
+          "max_abs": 95.5
+        },
+        {
+          "module": "decoder.blocks.3.1",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 27.84356117248535
+        },
+        {
+          "module": "decoder.blocks.3.2",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 27.84356117248535
+        },
+        {
+          "module": "decoder.blocks.3.3",
+          "input": false,
+          "dtype": "torch.bfloat16",
+          "bad": 0,
+          "max_abs": 35.0
+        },
+        {
+          "module": "decoder.blocks.3.4",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 22.44378662109375
+        },
+        {
+          "module": "decoder.blocks.3.5",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 22.44378662109375
+        },
+        {
+          "module": "decoder.upconvs.4",
+          "input": false,
+          "dtype": "torch.bfloat16",
+          "bad": 0,
+          "max_abs": 5.90625
+        },
+        {
+          "module": "decoder.blocks.4.0",
+          "input": false,
+          "dtype": "torch.bfloat16",
+          "bad": 0,
+          "max_abs": 12.125
+        },
+        {
+          "module": "decoder.blocks.4.1",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 9.69924545288086
+        },
+        {
+          "module": "decoder.blocks.4.2",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 9.69924545288086
+        },
+        {
+          "module": "decoder.blocks.4.3",
+          "input": false,
+          "dtype": "torch.bfloat16",
+          "bad": 0,
+          "max_abs": 24.375
+        },
+        {
+          "module": "decoder.blocks.4.4",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 20.828868865966797
+        },
+        {
+          "module": "decoder.blocks.4.5",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 20.828868865966797
+        },
+        {
+          "module": "decoder.output",
+          "input": false,
+          "dtype": "torch.bfloat16",
+          "bad": 0,
+          "max_abs": 12.625
+        }
+      ]
+    },
+    "torch.float32": {
+      "loss": 0.11661916226148605,
+      "bad_logits_inside_valid": 0,
+      "first_nonfinite": [],
+      "stages": [
+        {
+          "module": "encoder.conv1",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 7.941187858581543
+        },
+        {
+          "module": "encoder.bn1",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 15.448079109191895
+        },
+        {
+          "module": "encoder.relu",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 14.802970886230469
+        },
+        {
+          "module": "encoder.maxpool",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 14.802970886230469
+        },
+        {
+          "module": "encoder.layer1.0.conv1",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 94.20825958251953
+        },
+        {
+          "module": "encoder.layer1.0.bn1",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 28.895339965820312
+        },
+        {
+          "module": "encoder.layer1.0.relu",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 28.895339965820312
+        },
+        {
+          "module": "encoder.layer1.0.conv2",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 105.59029388427734
+        },
+        {
+          "module": "encoder.layer1.0.bn2",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 32.216182708740234
+        },
+        {
+          "module": "encoder.layer1.0.relu",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 32.216182708740234
+        },
+        {
+          "module": "encoder.layer1.1.conv1",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 177.54856872558594
+        },
+        {
+          "module": "encoder.layer1.1.bn1",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 28.65628433227539
+        },
+        {
+          "module": "encoder.layer1.1.relu",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 28.65628433227539
+        },
+        {
+          "module": "encoder.layer1.1.conv2",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 194.19285583496094
+        },
+        {
+          "module": "encoder.layer1.1.bn2",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 41.09546661376953
+        },
+        {
+          "module": "encoder.layer1.1.relu",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 58.845130920410156
+        },
+        {
+          "module": "encoder.layer2.0.conv1",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 389.8990478515625
+        },
+        {
+          "module": "encoder.layer2.0.bn1",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 35.63160705566406
+        },
+        {
+          "module": "encoder.layer2.0.relu",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 35.63160705566406
+        },
+        {
+          "module": "encoder.layer2.0.conv2",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 381.3511047363281
+        },
+        {
+          "module": "encoder.layer2.0.bn2",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 39.42683792114258
+        },
+        {
+          "module": "encoder.layer2.0.downsample.0",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 88.93700408935547
+        },
+        {
+          "module": "encoder.layer2.0.downsample.1",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 42.94881057739258
+        },
+        {
+          "module": "encoder.layer2.0.relu",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 73.08152770996094
+        },
+        {
+          "module": "encoder.layer2.1.conv1",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 436.40966796875
+        },
+        {
+          "module": "encoder.layer2.1.bn1",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 66.80416870117188
+        },
+        {
+          "module": "encoder.layer2.1.relu",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 57.74867630004883
+        },
+        {
+          "module": "encoder.layer2.1.conv2",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 365.7449951171875
+        },
+        {
+          "module": "encoder.layer2.1.bn2",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 63.38367462158203
+        },
+        {
+          "module": "encoder.layer2.1.relu",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 112.94210815429688
+        },
+        {
+          "module": "encoder.layer3.0.conv1",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 705.9494018554688
+        },
+        {
+          "module": "encoder.layer3.0.bn1",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 62.39204788208008
+        },
+        {
+          "module": "encoder.layer3.0.relu",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 62.39204788208008
+        },
+        {
+          "module": "encoder.layer3.0.conv2",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 765.4811401367188
+        },
+        {
+          "module": "encoder.layer3.0.bn2",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 64.36878967285156
+        },
+        {
+          "module": "encoder.layer3.0.downsample.0",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 154.42843627929688
+        },
+        {
+          "module": "encoder.layer3.0.downsample.1",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 64.39986419677734
+        },
+        {
+          "module": "encoder.layer3.0.relu",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 117.64075469970703
+        },
+        {
+          "module": "encoder.layer3.1.conv1",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 1559.82666015625
+        },
+        {
+          "module": "encoder.layer3.1.bn1",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 88.70428466796875
+        },
+        {
+          "module": "encoder.layer3.1.relu",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 86.54428100585938
+        },
+        {
+          "module": "encoder.layer3.1.conv2",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 1281.55078125
+        },
+        {
+          "module": "encoder.layer3.1.bn2",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 95.60624694824219
+        },
+        {
+          "module": "encoder.layer3.1.relu",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 167.548095703125
+        },
+        {
+          "module": "encoder.layer4.0.conv1",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 2430.842041015625
+        },
+        {
+          "module": "encoder.layer4.0.bn1",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 100.83732604980469
+        },
+        {
+          "module": "encoder.layer4.0.relu",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 100.63084411621094
+        },
+        {
+          "module": "encoder.layer4.0.conv2",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 1940.6236572265625
+        },
+        {
+          "module": "encoder.layer4.0.bn2",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 149.46798706054688
+        },
+        {
+          "module": "encoder.layer4.0.downsample.0",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 609.7240600585938
+        },
+        {
+          "module": "encoder.layer4.0.downsample.1",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 122.7072525024414
+        },
+        {
+          "module": "encoder.layer4.0.relu",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 162.99440002441406
+        },
+        {
+          "module": "encoder.layer4.1.conv1",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 2873.496826171875
+        },
+        {
+          "module": "encoder.layer4.1.bn1",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 111.4671859741211
+        },
+        {
+          "module": "encoder.layer4.1.relu",
+          "input": true,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 111.4671859741211
+        },
+        {
+          "module": "encoder.layer4.1.relu",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 102.90536499023438
+        },
+        {
+          "module": "encoder.layer4.1.conv2",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 2087.366943359375
+        },
+        {
+          "module": "encoder.layer4.1.bn2",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 82.05814361572266
+        },
+        {
+          "module": "encoder.layer4.1.relu",
+          "input": true,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 180.301513671875
+        },
+        {
+          "module": "encoder.layer4.1.relu",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 180.301513671875
+        },
+        {
+          "module": "decoder.upconvs.0",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 1376.59033203125
+        },
+        {
+          "module": "decoder.blocks.0.0",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 67811.1015625
+        },
+        {
+          "module": "decoder.blocks.0.1",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 13.689483642578125
+        },
+        {
+          "module": "decoder.blocks.0.2",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 13.689483642578125
+        },
+        {
+          "module": "decoder.blocks.0.3",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 309.77825927734375
+        },
+        {
+          "module": "decoder.blocks.0.4",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 15.677314758300781
+        },
+        {
+          "module": "decoder.blocks.0.5",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 15.677314758300781
+        },
+        {
+          "module": "decoder.upconvs.1",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 38.45237350463867
+        },
+        {
+          "module": "decoder.blocks.1.0",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 1332.3160400390625
+        },
+        {
+          "module": "decoder.blocks.1.1",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 17.429645538330078
+        },
+        {
+          "module": "decoder.blocks.1.2",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 17.429645538330078
+        },
+        {
+          "module": "decoder.blocks.1.3",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 352.79620361328125
+        },
+        {
+          "module": "decoder.blocks.1.4",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 13.175433158874512
+        },
+        {
+          "module": "decoder.blocks.1.5",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 6.667616844177246
+        },
+        {
+          "module": "decoder.upconvs.2",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 1.6378849744796753
+        },
+        {
+          "module": "decoder.blocks.2.0",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 433.5201110839844
+        },
+        {
+          "module": "decoder.blocks.2.1",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 25.084672927856445
+        },
+        {
+          "module": "decoder.blocks.2.2",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 23.911771774291992
+        },
+        {
+          "module": "decoder.blocks.2.3",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 54.84523391723633
+        },
+        {
+          "module": "decoder.blocks.2.4",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 33.16151428222656
+        },
+        {
+          "module": "decoder.blocks.2.5",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 33.16151428222656
+        },
+        {
+          "module": "decoder.upconvs.3",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 20.66151237487793
+        },
+        {
+          "module": "decoder.blocks.3.0",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 95.60192108154297
+        },
+        {
+          "module": "decoder.blocks.3.1",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 27.87744140625
+        },
+        {
+          "module": "decoder.blocks.3.2",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 27.87744140625
+        },
+        {
+          "module": "decoder.blocks.3.3",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 35.09953689575195
+        },
+        {
+          "module": "decoder.blocks.3.4",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 22.507665634155273
+        },
+        {
+          "module": "decoder.blocks.3.5",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 22.507665634155273
+        },
+        {
+          "module": "decoder.upconvs.4",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 5.912808418273926
+        },
+        {
+          "module": "decoder.blocks.4.0",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 12.160393714904785
+        },
+        {
+          "module": "decoder.blocks.4.1",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 9.721065521240234
+        },
+        {
+          "module": "decoder.blocks.4.2",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 9.721065521240234
+        },
+        {
+          "module": "decoder.blocks.4.3",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 24.370006561279297
+        },
+        {
+          "module": "decoder.blocks.4.4",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 20.814685821533203
+        },
+        {
+          "module": "decoder.blocks.4.5",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 20.814685821533203
+        },
+        {
+          "module": "decoder.output",
+          "input": false,
+          "dtype": "torch.float32",
+          "bad": 0,
+          "max_abs": 12.653905868530273
+        }
+      ]
+    }
+  }
+}

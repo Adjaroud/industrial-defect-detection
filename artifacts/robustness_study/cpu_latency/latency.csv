@@ -1,0 +1,5 @@
+experiment,device,precision,stage,n,median_ms,p95_ms
+E1,cpu,FP32,forward,64,105.4046,125.95645499999999
+E1,cpu,FP32,pipeline,64,106.88425000000001,118.456275
+E4b,cpu,FP32,forward,64,151.1877,192.041015
+E4b,cpu,FP32,pipeline,64,151.7951,161.69528499999998

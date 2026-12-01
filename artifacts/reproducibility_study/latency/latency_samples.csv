@@ -1,0 +1,769 @@
+experiment,device,precision,stage,repeat,image_id,ms
+E1,cpu,FP32,forward,1,10001,104.3549
+E1,cpu,FP32,forward,1,10089,109.3262
+E1,cpu,FP32,forward,1,10146,98.41
+E1,cpu,FP32,forward,1,10200,102.5586
+E1,cpu,FP32,forward,1,10270,109.0988
+E1,cpu,FP32,forward,1,10352,99.0044
+E1,cpu,FP32,forward,1,10428,108.6986
+E1,cpu,FP32,forward,1,10490,106.504
+E1,cpu,FP32,forward,1,10548,107.6994
+E1,cpu,FP32,forward,1,10607,106.8969
+E1,cpu,FP32,forward,1,10710,102.9086
+E1,cpu,FP32,forward,1,10784,105.4249
+E1,cpu,FP32,forward,1,10913,97.3479
+E1,cpu,FP32,forward,1,11004,116.167
+E1,cpu,FP32,forward,1,11070,96.6805
+E1,cpu,FP32,forward,1,11155,97.2564
+E1,cpu,FP32,forward,1,11226,104.8838
+E1,cpu,FP32,forward,1,11280,95.6936
+E1,cpu,FP32,forward,1,11354,111.8357
+E1,cpu,FP32,forward,1,11457,103.1136
+E1,cpu,FP32,forward,1,11505,116.7583
+E1,cpu,FP32,forward,1,11572,116.7325
+E1,cpu,FP32,forward,1,11658,97.241
+E1,cpu,FP32,forward,1,11723,100.69
+E1,cpu,FP32,forward,1,11790,112.4088
+E1,cpu,FP32,forward,1,11880,100.5882
+E1,cpu,FP32,forward,1,11974,108.6887
+E1,cpu,FP32,forward,1,12025,97.7566
+E1,cpu,FP32,forward,1,12101,103.1767
+E1,cpu,FP32,forward,1,12191,101.2692
+E1,cpu,FP32,forward,1,12294,104.1871
+E1,cpu,FP32,forward,1,12330,105.7004
+E1,cpu,FP32,forward,2,10001,97.1238
+E1,cpu,FP32,forward,2,10089,98.9091
+E1,cpu,FP32,forward,2,10146,99.8378
+E1,cpu,FP32,forward,2,10200,99.4568
+E1,cpu,FP32,forward,2,10270,109.5435
+E1,cpu,FP32,forward,2,10352,102.7361
+E1,cpu,FP32,forward,2,10428,104.4031
+E1,cpu,FP32,forward,2,10490,99.5454
+E1,cpu,FP32,forward,2,10548,98.5733
+E1,cpu,FP32,forward,2,10607,99.9032
+E1,cpu,FP32,forward,2,10710,101.3557
+E1,cpu,FP32,forward,2,10784,96.8112
+E1,cpu,FP32,forward,2,10913,98.1742
+E1,cpu,FP32,forward,2,11004,96.0145
+E1,cpu,FP32,forward,2,11070,98.9258
+E1,cpu,FP32,forward,2,11155,104.0191
+E1,cpu,FP32,forward,2,11226,98.1758
+E1,cpu,FP32,forward,2,11280,97.2277
+E1,cpu,FP32,forward,2,11354,98.6921
+E1,cpu,FP32,forward,2,11457,98.3215
+E1,cpu,FP32,forward,2,11505,98.057
+E1,cpu,FP32,forward,2,11572,97.0934
+E1,cpu,FP32,forward,2,11658,96.7852
+E1,cpu,FP32,forward,2,11723,94.2972
+E1,cpu,FP32,forward,2,11790,111.5475
+E1,cpu,FP32,forward,2,11880,106.4495
+E1,cpu,FP32,forward,2,11974,103.8217
+E1,cpu,FP32,forward,2,12025,98.4224
+E1,cpu,FP32,forward,2,12101,98.9777
+E1,cpu,FP32,forward,2,12191,99.6643
+E1,cpu,FP32,forward,2,12294,98.5641
+E1,cpu,FP32,forward,2,12330,99.9819
+E1,cpu,FP32,pipeline,1,10001,107.5063
+E1,cpu,FP32,pipeline,1,10089,106.4639
+E1,cpu,FP32,pipeline,1,10146,106.9554
+E1,cpu,FP32,pipeline,1,10200,108.2974
+E1,cpu,FP32,pipeline,1,10270,105.6104
+E1,cpu,FP32,pipeline,1,10352,102.9504
+E1,cpu,FP32,pipeline,1,10428,112.1507
+E1,cpu,FP32,pipeline,1,10490,103.4094
+E1,cpu,FP32,pipeline,1,10548,104.569
+E1,cpu,FP32,pipeline,1,10607,103.7532
+E1,cpu,FP32,pipeline,1,10710,105.6693
+E1,cpu,FP32,pipeline,1,10784,110.7785
+E1,cpu,FP32,pipeline,1,10913,111.6834
+E1,cpu,FP32,pipeline,1,11004,107.2707
+E1,cpu,FP32,pipeline,1,11070,98.4954
+E1,cpu,FP32,pipeline,1,11155,111.6821
+E1,cpu,FP32,pipeline,1,11226,104.319
+E1,cpu,FP32,pipeline,1,11280,105.3954
+E1,cpu,FP32,pipeline,1,11354,102.8997
+E1,cpu,FP32,pipeline,1,11457,102.5419
+E1,cpu,FP32,pipeline,1,11505,101.5222
+E1,cpu,FP32,pipeline,1,11572,104.5738
+E1,cpu,FP32,pipeline,1,11658,115.5565
+E1,cpu,FP32,pipeline,1,11723,110.289
+E1,cpu,FP32,pipeline,1,11790,100.7861
+E1,cpu,FP32,pipeline,1,11880,109.8131
+E1,cpu,FP32,pipeline,1,11974,103.907
+E1,cpu,FP32,pipeline,1,12025,104.5864
+E1,cpu,FP32,pipeline,1,12101,106.8905
+E1,cpu,FP32,pipeline,1,12191,105.0457
+E1,cpu,FP32,pipeline,1,12294,104.8869
+E1,cpu,FP32,pipeline,1,12330,107.2629
+E1,cpu,FP32,pipeline,2,10001,104.2471
+E1,cpu,FP32,pipeline,2,10089,115.5368
+E1,cpu,FP32,pipeline,2,10146,104.6725
+E1,cpu,FP32,pipeline,2,10200,113.7623
+E1,cpu,FP32,pipeline,2,10270,106.6961
+E1,cpu,FP32,pipeline,2,10352,109.7807
+E1,cpu,FP32,pipeline,2,10428,111.6701
+E1,cpu,FP32,pipeline,2,10490,103.9004
+E1,cpu,FP32,pipeline,2,10548,104.3853
+E1,cpu,FP32,pipeline,2,10607,105.7216
+E1,cpu,FP32,pipeline,2,10710,105.4096
+E1,cpu,FP32,pipeline,2,10784,120.1548
+E1,cpu,FP32,pipeline,2,10913,114.2148
+E1,cpu,FP32,pipeline,2,11004,108.5925
+E1,cpu,FP32,pipeline,2,11070,108.801
+E1,cpu,FP32,pipeline,2,11155,110.6664
+E1,cpu,FP32,pipeline,2,11226,107.5928
+E1,cpu,FP32,pipeline,2,11280,106.3362
+E1,cpu,FP32,pipeline,2,11354,114.5167
+E1,cpu,FP32,pipeline,2,11457,108.7256
+E1,cpu,FP32,pipeline,2,11505,113.7804
+E1,cpu,FP32,pipeline,2,11572,101.8571
+E1,cpu,FP32,pipeline,2,11658,108.7871
+E1,cpu,FP32,pipeline,2,11723,109.4683
+E1,cpu,FP32,pipeline,2,11790,103.1949
+E1,cpu,FP32,pipeline,2,11880,107.0095
+E1,cpu,FP32,pipeline,2,11974,116.9039
+E1,cpu,FP32,pipeline,2,12025,105.868
+E1,cpu,FP32,pipeline,2,12101,112.5443
+E1,cpu,FP32,pipeline,2,12191,105.4732
+E1,cpu,FP32,pipeline,2,12294,116.5695
+E1,cpu,FP32,pipeline,2,12330,105.6577
+E1,cuda,FP32,forward,1,10001,25.8482
+E1,cuda,FP32,forward,1,10089,25.7412
+E1,cuda,FP32,forward,1,10146,25.7912
+E1,cuda,FP32,forward,1,10200,25.9267
+E1,cuda,FP32,forward,1,10270,26.0152
+E1,cuda,FP32,forward,1,10352,26.0181
+E1,cuda,FP32,forward,1,10428,25.9429
+E1,cuda,FP32,forward,1,10490,25.8739
+E1,cuda,FP32,forward,1,10548,25.9552
+E1,cuda,FP32,forward,1,10607,26.0004
+E1,cuda,FP32,forward,1,10710,25.9855
+E1,cuda,FP32,forward,1,10784,25.8743
+E1,cuda,FP32,forward,1,10913,25.8086
+E1,cuda,FP32,forward,1,11004,25.8257
+E1,cuda,FP32,forward,1,11070,25.7936
+E1,cuda,FP32,forward,1,11155,25.7904
+E1,cuda,FP32,forward,1,11226,25.99
+E1,cuda,FP32,forward,1,11280,25.7413
+E1,cuda,FP32,forward,1,11354,25.8774
+E1,cuda,FP32,forward,1,11457,25.8111
+E1,cuda,FP32,forward,1,11505,25.7862
+E1,cuda,FP32,forward,1,11572,25.7733
+E1,cuda,FP32,forward,1,11658,25.8231
+E1,cuda,FP32,forward,1,11723,25.8936
+E1,cuda,FP32,forward,1,11790,25.8399
+E1,cuda,FP32,forward,1,11880,25.9211
+E1,cuda,FP32,forward,1,11974,25.9894
+E1,cuda,FP32,forward,1,12025,25.9396
+E1,cuda,FP32,forward,1,12101,25.863
+E1,cuda,FP32,forward,1,12191,25.8799
+E1,cuda,FP32,forward,1,12294,25.871
+E1,cuda,FP32,forward,1,12330,25.8481
+E1,cuda,FP32,forward,2,10001,26.0277
+E1,cuda,FP32,forward,2,10089,26.2187
+E1,cuda,FP32,forward,2,10146,26.3107
+E1,cuda,FP32,forward,2,10200,26.1483
+E1,cuda,FP32,forward,2,10270,26.0979
+E1,cuda,FP32,forward,2,10352,26.0748
+E1,cuda,FP32,forward,2,10428,25.9855
+E1,cuda,FP32,forward,2,10490,26.017
+E1,cuda,FP32,forward,2,10548,25.9481
+E1,cuda,FP32,forward,2,10607,25.858
+E1,cuda,FP32,forward,2,10710,25.8795
+E1,cuda,FP32,forward,2,10784,25.8741
+E1,cuda,FP32,forward,2,10913,26.0044
+E1,cuda,FP32,forward,2,11004,25.8518
+E1,cuda,FP32,forward,2,11070,25.9746
+E1,cuda,FP32,forward,2,11155,25.8391
+E1,cuda,FP32,forward,2,11226,25.8693
+E1,cuda,FP32,forward,2,11280,25.8872
+E1,cuda,FP32,forward,2,11354,25.9089
+E1,cuda,FP32,forward,2,11457,25.8473
+E1,cuda,FP32,forward,2,11505,25.8843
+E1,cuda,FP32,forward,2,11572,25.8913
+E1,cuda,FP32,forward,2,11658,25.8318
+E1,cuda,FP32,forward,2,11723,25.8113
+E1,cuda,FP32,forward,2,11790,26.0284
+E1,cuda,FP32,forward,2,11880,25.9514
+E1,cuda,FP32,forward,2,11974,25.8282
+E1,cuda,FP32,forward,2,12025,25.863
+E1,cuda,FP32,forward,2,12101,25.8944
+E1,cuda,FP32,forward,2,12191,25.8591
+E1,cuda,FP32,forward,2,12294,25.9631
+E1,cuda,FP32,forward,2,12330,26.0064
+E1,cuda,FP32,pipeline,1,10001,30.9239
+E1,cuda,FP32,pipeline,1,10089,30.4797
+E1,cuda,FP32,pipeline,1,10146,31.2804
+E1,cuda,FP32,pipeline,1,10200,30.7307
+E1,cuda,FP32,pipeline,1,10270,31.4897
+E1,cuda,FP32,pipeline,1,10352,30.9595
+E1,cuda,FP32,pipeline,1,10428,30.6768
+E1,cuda,FP32,pipeline,1,10490,31.0593
+E1,cuda,FP32,pipeline,1,10548,30.7271
+E1,cuda,FP32,pipeline,1,10607,31.0359
+E1,cuda,FP32,pipeline,1,10710,30.4495
+E1,cuda,FP32,pipeline,1,10784,31.6218
+E1,cuda,FP32,pipeline,1,10913,31.1573
+E1,cuda,FP32,pipeline,1,11004,31.2373
+E1,cuda,FP32,pipeline,1,11070,30.6827
+E1,cuda,FP32,pipeline,1,11155,31.0259
+E1,cuda,FP32,pipeline,1,11226,30.8881
+E1,cuda,FP32,pipeline,1,11280,31.3536
+E1,cuda,FP32,pipeline,1,11354,31.6927
+E1,cuda,FP32,pipeline,1,11457,31.2652
+E1,cuda,FP32,pipeline,1,11505,30.9803
+E1,cuda,FP32,pipeline,1,11572,30.4023
+E1,cuda,FP32,pipeline,1,11658,31.393
+E1,cuda,FP32,pipeline,1,11723,31.3546
+E1,cuda,FP32,pipeline,1,11790,31.0117
+E1,cuda,FP32,pipeline,1,11880,30.9904
+E1,cuda,FP32,pipeline,1,11974,30.662
+E1,cuda,FP32,pipeline,1,12025,31.1415
+E1,cuda,FP32,pipeline,1,12101,30.1808
+E1,cuda,FP32,pipeline,1,12191,30.8751
+E1,cuda,FP32,pipeline,1,12294,30.5148
+E1,cuda,FP32,pipeline,1,12330,30.4957
+E1,cuda,FP32,pipeline,2,10001,31.6595
+E1,cuda,FP32,pipeline,2,10089,31.7087
+E1,cuda,FP32,pipeline,2,10146,30.8905
+E1,cuda,FP32,pipeline,2,10200,31.0505
+E1,cuda,FP32,pipeline,2,10270,30.9007
+E1,cuda,FP32,pipeline,2,10352,30.7178
+E1,cuda,FP32,pipeline,2,10428,31.1588
+E1,cuda,FP32,pipeline,2,10490,30.7462
+E1,cuda,FP32,pipeline,2,10548,31.4017
+E1,cuda,FP32,pipeline,2,10607,31.1038
+E1,cuda,FP32,pipeline,2,10710,30.7558
+E1,cuda,FP32,pipeline,2,10784,30.6015
+E1,cuda,FP32,pipeline,2,10913,31.1521
+E1,cuda,FP32,pipeline,2,11004,30.7392
+E1,cuda,FP32,pipeline,2,11070,30.857
+E1,cuda,FP32,pipeline,2,11155,31.3174
+E1,cuda,FP32,pipeline,2,11226,31.2201
+E1,cuda,FP32,pipeline,2,11280,30.8009
+E1,cuda,FP32,pipeline,2,11354,30.6696
+E1,cuda,FP32,pipeline,2,11457,30.7049
+E1,cuda,FP32,pipeline,2,11505,30.8413
+E1,cuda,FP32,pipeline,2,11572,31.0423
+E1,cuda,FP32,pipeline,2,11658,30.8434
+E1,cuda,FP32,pipeline,2,11723,31.4756
+E1,cuda,FP32,pipeline,2,11790,31.6665
+E1,cuda,FP32,pipeline,2,11880,31.807
+E1,cuda,FP32,pipeline,2,11974,30.8021
+E1,cuda,FP32,pipeline,2,12025,30.4461
+E1,cuda,FP32,pipeline,2,12101,30.7273
+E1,cuda,FP32,pipeline,2,12191,31.0212
+E1,cuda,FP32,pipeline,2,12294,31.5048
+E1,cuda,FP32,pipeline,2,12330,30.7356
+E1,cuda,AMP FP16,forward,1,10001,14.0711
+E1,cuda,AMP FP16,forward,1,10089,14.0661
+E1,cuda,AMP FP16,forward,1,10146,14.0552
+E1,cuda,AMP FP16,forward,1,10200,13.9117
+E1,cuda,AMP FP16,forward,1,10270,14.0254
+E1,cuda,AMP FP16,forward,1,10352,13.8751
+E1,cuda,AMP FP16,forward,1,10428,13.9071
+E1,cuda,AMP FP16,forward,1,10490,13.8768
+E1,cuda,AMP FP16,forward,1,10548,13.9391
+E1,cuda,AMP FP16,forward,1,10607,13.9873
+E1,cuda,AMP FP16,forward,1,10710,14.1896
+E1,cuda,AMP FP16,forward,1,10784,13.8119
+E1,cuda,AMP FP16,forward,1,10913,13.8682
+E1,cuda,AMP FP16,forward,1,11004,14.1972
+E1,cuda,AMP FP16,forward,1,11070,13.9283
+E1,cuda,AMP FP16,forward,1,11155,13.961
+E1,cuda,AMP FP16,forward,1,11226,13.8893
+E1,cuda,AMP FP16,forward,1,11280,13.8024
+E1,cuda,AMP FP16,forward,1,11354,13.8169
+E1,cuda,AMP FP16,forward,1,11457,13.9898
+E1,cuda,AMP FP16,forward,1,11505,13.9687
+E1,cuda,AMP FP16,forward,1,11572,13.9697
+E1,cuda,AMP FP16,forward,1,11658,13.9149
+E1,cuda,AMP FP16,forward,1,11723,13.9796
+E1,cuda,AMP FP16,forward,1,11790,13.8033
+E1,cuda,AMP FP16,forward,1,11880,13.9355
+E1,cuda,AMP FP16,forward,1,11974,13.9072
+E1,cuda,AMP FP16,forward,1,12025,14.0021
+E1,cuda,AMP FP16,forward,1,12101,13.9984
+E1,cuda,AMP FP16,forward,1,12191,13.881
+E1,cuda,AMP FP16,forward,1,12294,13.8134
+E1,cuda,AMP FP16,forward,1,12330,13.884
+E1,cuda,AMP FP16,forward,2,10001,13.9367
+E1,cuda,AMP FP16,forward,2,10089,13.9144
+E1,cuda,AMP FP16,forward,2,10146,13.9271
+E1,cuda,AMP FP16,forward,2,10200,14.0785
+E1,cuda,AMP FP16,forward,2,10270,13.8502
+E1,cuda,AMP FP16,forward,2,10352,13.883
+E1,cuda,AMP FP16,forward,2,10428,14.0727
+E1,cuda,AMP FP16,forward,2,10490,14.2042
+E1,cuda,AMP FP16,forward,2,10548,14.2101
+E1,cuda,AMP FP16,forward,2,10607,14.1494
+E1,cuda,AMP FP16,forward,2,10710,14.049
+E1,cuda,AMP FP16,forward,2,10784,13.8969
+E1,cuda,AMP FP16,forward,2,10913,13.8864
+E1,cuda,AMP FP16,forward,2,11004,13.9455
+E1,cuda,AMP FP16,forward,2,11070,13.9367
+E1,cuda,AMP FP16,forward,2,11155,14.1293
+E1,cuda,AMP FP16,forward,2,11226,13.9382
+E1,cuda,AMP FP16,forward,2,11280,14.0787
+E1,cuda,AMP FP16,forward,2,11354,13.9817
+E1,cuda,AMP FP16,forward,2,11457,14.3169
+E1,cuda,AMP FP16,forward,2,11505,13.9106
+E1,cuda,AMP FP16,forward,2,11572,14.1405
+E1,cuda,AMP FP16,forward,2,11658,13.9217
+E1,cuda,AMP FP16,forward,2,11723,13.8248
+E1,cuda,AMP FP16,forward,2,11790,13.9123
+E1,cuda,AMP FP16,forward,2,11880,14.223
+E1,cuda,AMP FP16,forward,2,11974,13.9134
+E1,cuda,AMP FP16,forward,2,12025,13.9463
+E1,cuda,AMP FP16,forward,2,12101,13.995
+E1,cuda,AMP FP16,forward,2,12191,13.9521
+E1,cuda,AMP FP16,forward,2,12294,13.9649
+E1,cuda,AMP FP16,forward,2,12330,13.9104
+E1,cuda,AMP FP16,pipeline,1,10001,23.362
+E1,cuda,AMP FP16,pipeline,1,10089,24.4506
+E1,cuda,AMP FP16,pipeline,1,10146,21.614
+E1,cuda,AMP FP16,pipeline,1,10200,20.4737
+E1,cuda,AMP FP16,pipeline,1,10270,19.1309
+E1,cuda,AMP FP16,pipeline,1,10352,18.9924
+E1,cuda,AMP FP16,pipeline,1,10428,18.8258
+E1,cuda,AMP FP16,pipeline,1,10490,19.0081
+E1,cuda,AMP FP16,pipeline,1,10548,19.1205
+E1,cuda,AMP FP16,pipeline,1,10607,20.5783
+E1,cuda,AMP FP16,pipeline,1,10710,19.7559
+E1,cuda,AMP FP16,pipeline,1,10784,19.2782
+E1,cuda,AMP FP16,pipeline,1,10913,19.5795
+E1,cuda,AMP FP16,pipeline,1,11004,19.3842
+E1,cuda,AMP FP16,pipeline,1,11070,19.8836
+E1,cuda,AMP FP16,pipeline,1,11155,20.9216
+E1,cuda,AMP FP16,pipeline,1,11226,19.3651
+E1,cuda,AMP FP16,pipeline,1,11280,19.3626
+E1,cuda,AMP FP16,pipeline,1,11354,19.4651
+E1,cuda,AMP FP16,pipeline,1,11457,20.1611
+E1,cuda,AMP FP16,pipeline,1,11505,20.8233
+E1,cuda,AMP FP16,pipeline,1,11572,19.3921
+E1,cuda,AMP FP16,pipeline,1,11658,19.0753
+E1,cuda,AMP FP16,pipeline,1,11723,19.6154
+E1,cuda,AMP FP16,pipeline,1,11790,19.6084
+E1,cuda,AMP FP16,pipeline,1,11880,21.2899
+E1,cuda,AMP FP16,pipeline,1,11974,19.4071
+E1,cuda,AMP FP16,pipeline,1,12025,18.7549
+E1,cuda,AMP FP16,pipeline,1,12101,19.0887
+E1,cuda,AMP FP16,pipeline,1,12191,19.6617
+E1,cuda,AMP FP16,pipeline,1,12294,19.8354
+E1,cuda,AMP FP16,pipeline,1,12330,19.5133
+E1,cuda,AMP FP16,pipeline,2,10001,19.4091
+E1,cuda,AMP FP16,pipeline,2,10089,19.1143
+E1,cuda,AMP FP16,pipeline,2,10146,19.3142
+E1,cuda,AMP FP16,pipeline,2,10200,19.05
+E1,cuda,AMP FP16,pipeline,2,10270,19.3481
+E1,cuda,AMP FP16,pipeline,2,10352,20.3543
+E1,cuda,AMP FP16,pipeline,2,10428,19.433
+E1,cuda,AMP FP16,pipeline,2,10490,19.5473
+E1,cuda,AMP FP16,pipeline,2,10548,19.5437
+E1,cuda,AMP FP16,pipeline,2,10607,19.5977
+E1,cuda,AMP FP16,pipeline,2,10710,19.9004
+E1,cuda,AMP FP16,pipeline,2,10784,19.5158
+E1,cuda,AMP FP16,pipeline,2,10913,19.2698
+E1,cuda,AMP FP16,pipeline,2,11004,19.4559
+E1,cuda,AMP FP16,pipeline,2,11070,19.4083
+E1,cuda,AMP FP16,pipeline,2,11155,20.251
+E1,cuda,AMP FP16,pipeline,2,11226,19.8019
+E1,cuda,AMP FP16,pipeline,2,11280,19.5293
+E1,cuda,AMP FP16,pipeline,2,11354,19.4966
+E1,cuda,AMP FP16,pipeline,2,11457,19.7746
+E1,cuda,AMP FP16,pipeline,2,11505,19.3062
+E1,cuda,AMP FP16,pipeline,2,11572,19.6185
+E1,cuda,AMP FP16,pipeline,2,11658,19.9
+E1,cuda,AMP FP16,pipeline,2,11723,19.2763
+E1,cuda,AMP FP16,pipeline,2,11790,19.2059
+E1,cuda,AMP FP16,pipeline,2,11880,19.366
+E1,cuda,AMP FP16,pipeline,2,11974,19.2019
+E1,cuda,AMP FP16,pipeline,2,12025,18.9815
+E1,cuda,AMP FP16,pipeline,2,12101,19.4765
+E1,cuda,AMP FP16,pipeline,2,12191,19.4729
+E1,cuda,AMP FP16,pipeline,2,12294,19.2022
+E1,cuda,AMP FP16,pipeline,2,12330,19.1037
+E4b,cpu,FP32,forward,1,10001,144.0847
+E4b,cpu,FP32,forward,1,10089,149.0278
+E4b,cpu,FP32,forward,1,10146,150.9321
+E4b,cpu,FP32,forward,1,10200,146.515
+E4b,cpu,FP32,forward,1,10270,154.9065
+E4b,cpu,FP32,forward,1,10352,159.0579
+E4b,cpu,FP32,forward,1,10428,145.6222
+E4b,cpu,FP32,forward,1,10490,161.8994
+E4b,cpu,FP32,forward,1,10548,145.612
+E4b,cpu,FP32,forward,1,10607,147.7778
+E4b,cpu,FP32,forward,1,10710,149.701
+E4b,cpu,FP32,forward,1,10784,151.5892
+E4b,cpu,FP32,forward,1,10913,145.5168
+E4b,cpu,FP32,forward,1,11004,150.8407
+E4b,cpu,FP32,forward,1,11070,146.2599
+E4b,cpu,FP32,forward,1,11155,142.4439
+E4b,cpu,FP32,forward,1,11226,142.233
+E4b,cpu,FP32,forward,1,11280,148.3623
+E4b,cpu,FP32,forward,1,11354,148.7184
+E4b,cpu,FP32,forward,1,11457,146.1254
+E4b,cpu,FP32,forward,1,11505,144.9456
+E4b,cpu,FP32,forward,1,11572,146.1659
+E4b,cpu,FP32,forward,1,11658,143.9059
+E4b,cpu,FP32,forward,1,11723,147.1441
+E4b,cpu,FP32,forward,1,11790,148.1097
+E4b,cpu,FP32,forward,1,11880,158.6663
+E4b,cpu,FP32,forward,1,11974,149.2377
+E4b,cpu,FP32,forward,1,12025,158.8934
+E4b,cpu,FP32,forward,1,12101,142.4407
+E4b,cpu,FP32,forward,1,12191,143.2262
+E4b,cpu,FP32,forward,1,12294,144.2901
+E4b,cpu,FP32,forward,1,12330,144.6476
+E4b,cpu,FP32,forward,2,10001,147.0742
+E4b,cpu,FP32,forward,2,10089,145.0914
+E4b,cpu,FP32,forward,2,10146,165.9241
+E4b,cpu,FP32,forward,2,10200,161.4589
+E4b,cpu,FP32,forward,2,10270,147.2106
+E4b,cpu,FP32,forward,2,10352,144.4171
+E4b,cpu,FP32,forward,2,10428,160.2453
+E4b,cpu,FP32,forward,2,10490,148.3451
+E4b,cpu,FP32,forward,2,10548,151.7493
+E4b,cpu,FP32,forward,2,10607,143.6624
+E4b,cpu,FP32,forward,2,10710,144.1645
+E4b,cpu,FP32,forward,2,10784,149.471
+E4b,cpu,FP32,forward,2,10913,146.0568
+E4b,cpu,FP32,forward,2,11004,158.1899
+E4b,cpu,FP32,forward,2,11070,160.3922
+E4b,cpu,FP32,forward,2,11155,151.4856
+E4b,cpu,FP32,forward,2,11226,154.9579
+E4b,cpu,FP32,forward,2,11280,166.0593
+E4b,cpu,FP32,forward,2,11354,151.0504
+E4b,cpu,FP32,forward,2,11457,152.839
+E4b,cpu,FP32,forward,2,11505,152.5529
+E4b,cpu,FP32,forward,2,11572,148.0788
+E4b,cpu,FP32,forward,2,11658,147.928
+E4b,cpu,FP32,forward,2,11723,146.6991
+E4b,cpu,FP32,forward,2,11790,151.4779
+E4b,cpu,FP32,forward,2,11880,142.1346
+E4b,cpu,FP32,forward,2,11974,149.318
+E4b,cpu,FP32,forward,2,12025,141.5392
+E4b,cpu,FP32,forward,2,12101,150.1157
+E4b,cpu,FP32,forward,2,12191,150.5107
+E4b,cpu,FP32,forward,2,12294,147.3936
+E4b,cpu,FP32,forward,2,12330,151.5948
+E4b,cpu,FP32,pipeline,1,10001,152.6693
+E4b,cpu,FP32,pipeline,1,10089,144.8255
+E4b,cpu,FP32,pipeline,1,10146,147.6837
+E4b,cpu,FP32,pipeline,1,10200,146.0794
+E4b,cpu,FP32,pipeline,1,10270,146.4238
+E4b,cpu,FP32,pipeline,1,10352,149.3854
+E4b,cpu,FP32,pipeline,1,10428,147.2887
+E4b,cpu,FP32,pipeline,1,10490,156.7942
+E4b,cpu,FP32,pipeline,1,10548,157.2508
+E4b,cpu,FP32,pipeline,1,10607,152.2896
+E4b,cpu,FP32,pipeline,1,10710,152.4775
+E4b,cpu,FP32,pipeline,1,10784,148.8582
+E4b,cpu,FP32,pipeline,1,10913,149.6122
+E4b,cpu,FP32,pipeline,1,11004,152.0176
+E4b,cpu,FP32,pipeline,1,11070,155.6447
+E4b,cpu,FP32,pipeline,1,11155,151.7452
+E4b,cpu,FP32,pipeline,1,11226,148.2568
+E4b,cpu,FP32,pipeline,1,11280,148.2514
+E4b,cpu,FP32,pipeline,1,11354,148.5496
+E4b,cpu,FP32,pipeline,1,11457,150.1312
+E4b,cpu,FP32,pipeline,1,11505,148.0205
+E4b,cpu,FP32,pipeline,1,11572,152.2195
+E4b,cpu,FP32,pipeline,1,11658,148.1362
+E4b,cpu,FP32,pipeline,1,11723,149.1246
+E4b,cpu,FP32,pipeline,1,11790,152.1258
+E4b,cpu,FP32,pipeline,1,11880,150.2615
+E4b,cpu,FP32,pipeline,1,11974,149.0907
+E4b,cpu,FP32,pipeline,1,12025,148.4916
+E4b,cpu,FP32,pipeline,1,12101,152.0919
+E4b,cpu,FP32,pipeline,1,12191,145.0298
+E4b,cpu,FP32,pipeline,1,12294,149.1036
+E4b,cpu,FP32,pipeline,1,12330,148.028
+E4b,cpu,FP32,pipeline,2,10001,150.0664
+E4b,cpu,FP32,pipeline,2,10089,149.4229
+E4b,cpu,FP32,pipeline,2,10146,146.3669
+E4b,cpu,FP32,pipeline,2,10200,155.059
+E4b,cpu,FP32,pipeline,2,10270,159.719
+E4b,cpu,FP32,pipeline,2,10352,156.9455
+E4b,cpu,FP32,pipeline,2,10428,155.0886
+E4b,cpu,FP32,pipeline,2,10490,167.3524
+E4b,cpu,FP32,pipeline,2,10548,156.1015
+E4b,cpu,FP32,pipeline,2,10607,159.5279
+E4b,cpu,FP32,pipeline,2,10710,157.8224
+E4b,cpu,FP32,pipeline,2,10784,153.5104
+E4b,cpu,FP32,pipeline,2,10913,156.1398
+E4b,cpu,FP32,pipeline,2,11004,159.3792
+E4b,cpu,FP32,pipeline,2,11070,158.5136
+E4b,cpu,FP32,pipeline,2,11155,155.1309
+E4b,cpu,FP32,pipeline,2,11226,154.8092
+E4b,cpu,FP32,pipeline,2,11280,149.7245
+E4b,cpu,FP32,pipeline,2,11354,156.5225
+E4b,cpu,FP32,pipeline,2,11457,146.2019
+E4b,cpu,FP32,pipeline,2,11505,152.9369
+E4b,cpu,FP32,pipeline,2,11572,146.1518
+E4b,cpu,FP32,pipeline,2,11658,151.3775
+E4b,cpu,FP32,pipeline,2,11723,154.0254
+E4b,cpu,FP32,pipeline,2,11790,148.3943
+E4b,cpu,FP32,pipeline,2,11880,150.3382
+E4b,cpu,FP32,pipeline,2,11974,147.0394
+E4b,cpu,FP32,pipeline,2,12025,147.2856
+E4b,cpu,FP32,pipeline,2,12101,146.1462
+E4b,cpu,FP32,pipeline,2,12191,156.1524
+E4b,cpu,FP32,pipeline,2,12294,153.0785
+E4b,cpu,FP32,pipeline,2,12330,143.9672
+E4b,cuda,FP32,forward,1,10001,25.6783
+E4b,cuda,FP32,forward,1,10089,25.8201
+E4b,cuda,FP32,forward,1,10146,25.8935
+E4b,cuda,FP32,forward,1,10200,25.8097
+E4b,cuda,FP32,forward,1,10270,25.8128
+E4b,cuda,FP32,forward,1,10352,25.7249
+E4b,cuda,FP32,forward,1,10428,26.005
+E4b,cuda,FP32,forward,1,10490,25.8532
+E4b,cuda,FP32,forward,1,10548,26.0769
+E4b,cuda,FP32,forward,1,10607,25.6668
+E4b,cuda,FP32,forward,1,10710,25.6957
+E4b,cuda,FP32,forward,1,10784,25.7856
+E4b,cuda,FP32,forward,1,10913,25.9017
+E4b,cuda,FP32,forward,1,11004,25.6324
+E4b,cuda,FP32,forward,1,11070,25.6764
+E4b,cuda,FP32,forward,1,11155,25.6726
+E4b,cuda,FP32,forward,1,11226,25.6744
+E4b,cuda,FP32,forward,1,11280,25.7951
+E4b,cuda,FP32,forward,1,11354,25.6664
+E4b,cuda,FP32,forward,1,11457,25.6097
+E4b,cuda,FP32,forward,1,11505,25.6937
+E4b,cuda,FP32,forward,1,11572,25.8121
+E4b,cuda,FP32,forward,1,11658,25.7043
+E4b,cuda,FP32,forward,1,11723,25.738
+E4b,cuda,FP32,forward,1,11790,25.7695
+E4b,cuda,FP32,forward,1,11880,25.7448
+E4b,cuda,FP32,forward,1,11974,25.7684
+E4b,cuda,FP32,forward,1,12025,25.7008
+E4b,cuda,FP32,forward,1,12101,25.7118
+E4b,cuda,FP32,forward,1,12191,25.7433
+E4b,cuda,FP32,forward,1,12294,25.6872
+E4b,cuda,FP32,forward,1,12330,26.0121
+E4b,cuda,FP32,forward,2,10001,25.9572
+E4b,cuda,FP32,forward,2,10089,26.1274
+E4b,cuda,FP32,forward,2,10146,26.0616
+E4b,cuda,FP32,forward,2,10200,26.0943
+E4b,cuda,FP32,forward,2,10270,25.9424
+E4b,cuda,FP32,forward,2,10352,25.89
+E4b,cuda,FP32,forward,2,10428,25.9896
+E4b,cuda,FP32,forward,2,10490,25.7855
+E4b,cuda,FP32,forward,2,10548,25.7595
+E4b,cuda,FP32,forward,2,10607,25.7708
+E4b,cuda,FP32,forward,2,10710,25.9094
+E4b,cuda,FP32,forward,2,10784,25.7324
+E4b,cuda,FP32,forward,2,10913,25.6992
+E4b,cuda,FP32,forward,2,11004,25.9364
+E4b,cuda,FP32,forward,2,11070,25.8003
+E4b,cuda,FP32,forward,2,11155,25.7771
+E4b,cuda,FP32,forward,2,11226,25.7894
+E4b,cuda,FP32,forward,2,11280,25.7196
+E4b,cuda,FP32,forward,2,11354,25.6761
+E4b,cuda,FP32,forward,2,11457,25.6682
+E4b,cuda,FP32,forward,2,11505,25.7127
+E4b,cuda,FP32,forward,2,11572,25.7633
+E4b,cuda,FP32,forward,2,11658,25.7194
+E4b,cuda,FP32,forward,2,11723,25.6883
+E4b,cuda,FP32,forward,2,11790,25.7157
+E4b,cuda,FP32,forward,2,11880,25.8363
+E4b,cuda,FP32,forward,2,11974,25.638
+E4b,cuda,FP32,forward,2,12025,25.5657
+E4b,cuda,FP32,forward,2,12101,25.6414
+E4b,cuda,FP32,forward,2,12191,25.834
+E4b,cuda,FP32,forward,2,12294,25.8228
+E4b,cuda,FP32,forward,2,12330,25.8962
+E4b,cuda,FP32,pipeline,1,10001,30.5514
+E4b,cuda,FP32,pipeline,1,10089,30.656
+E4b,cuda,FP32,pipeline,1,10146,30.0938
+E4b,cuda,FP32,pipeline,1,10200,30.241
+E4b,cuda,FP32,pipeline,1,10270,30.222
+E4b,cuda,FP32,pipeline,1,10352,30.4718
+E4b,cuda,FP32,pipeline,1,10428,30.7091
+E4b,cuda,FP32,pipeline,1,10490,32.3106
+E4b,cuda,FP32,pipeline,1,10548,30.4775
+E4b,cuda,FP32,pipeline,1,10607,30.6673
+E4b,cuda,FP32,pipeline,1,10710,30.9817
+E4b,cuda,FP32,pipeline,1,10784,30.3406
+E4b,cuda,FP32,pipeline,1,10913,30.4318
+E4b,cuda,FP32,pipeline,1,11004,30.9873
+E4b,cuda,FP32,pipeline,1,11070,30.885
+E4b,cuda,FP32,pipeline,1,11155,30.0339
+E4b,cuda,FP32,pipeline,1,11226,30.8292
+E4b,cuda,FP32,pipeline,1,11280,30.2585
+E4b,cuda,FP32,pipeline,1,11354,30.6839
+E4b,cuda,FP32,pipeline,1,11457,30.588
+E4b,cuda,FP32,pipeline,1,11505,31.264
+E4b,cuda,FP32,pipeline,1,11572,30.0432
+E4b,cuda,FP32,pipeline,1,11658,30.59
+E4b,cuda,FP32,pipeline,1,11723,30.6546
+E4b,cuda,FP32,pipeline,1,11790,30.5225
+E4b,cuda,FP32,pipeline,1,11880,30.5689
+E4b,cuda,FP32,pipeline,1,11974,30.8655
+E4b,cuda,FP32,pipeline,1,12025,30.0598
+E4b,cuda,FP32,pipeline,1,12101,30.6802
+E4b,cuda,FP32,pipeline,1,12191,30.2222
+E4b,cuda,FP32,pipeline,1,12294,30.2303
+E4b,cuda,FP32,pipeline,1,12330,30.3047
+E4b,cuda,FP32,pipeline,2,10001,29.9972
+E4b,cuda,FP32,pipeline,2,10089,30.2777
+E4b,cuda,FP32,pipeline,2,10146,30.3418
+E4b,cuda,FP32,pipeline,2,10200,30.8035
+E4b,cuda,FP32,pipeline,2,10270,30.962
+E4b,cuda,FP32,pipeline,2,10352,31.4879
+E4b,cuda,FP32,pipeline,2,10428,30.394
+E4b,cuda,FP32,pipeline,2,10490,30.8245
+E4b,cuda,FP32,pipeline,2,10548,30.5604
+E4b,cuda,FP32,pipeline,2,10607,30.8559
+E4b,cuda,FP32,pipeline,2,10710,30.0203
+E4b,cuda,FP32,pipeline,2,10784,31.262
+E4b,cuda,FP32,pipeline,2,10913,30.9838
+E4b,cuda,FP32,pipeline,2,11004,30.9964
+E4b,cuda,FP32,pipeline,2,11070,30.5765
+E4b,cuda,FP32,pipeline,2,11155,30.0883
+E4b,cuda,FP32,pipeline,2,11226,30.3755
+E4b,cuda,FP32,pipeline,2,11280,30.3569
+E4b,cuda,FP32,pipeline,2,11354,31.1962
+E4b,cuda,FP32,pipeline,2,11457,30.2859
+E4b,cuda,FP32,pipeline,2,11505,30.3077
+E4b,cuda,FP32,pipeline,2,11572,30.2706
+E4b,cuda,FP32,pipeline,2,11658,30.5733
+E4b,cuda,FP32,pipeline,2,11723,30.7779
+E4b,cuda,FP32,pipeline,2,11790,31.5939
+E4b,cuda,FP32,pipeline,2,11880,30.8232
+E4b,cuda,FP32,pipeline,2,11974,30.9125
+E4b,cuda,FP32,pipeline,2,12025,30.4452
+E4b,cuda,FP32,pipeline,2,12101,31.0064
+E4b,cuda,FP32,pipeline,2,12191,30.3617
+E4b,cuda,FP32,pipeline,2,12294,30.6264
+E4b,cuda,FP32,pipeline,2,12330,30.7588
+E4b,cuda,AMP BF16,forward,1,10001,10.9569
+E4b,cuda,AMP BF16,forward,1,10089,10.9743
+E4b,cuda,AMP BF16,forward,1,10146,10.7649
+E4b,cuda,AMP BF16,forward,1,10200,10.9072
+E4b,cuda,AMP BF16,forward,1,10270,10.9006
+E4b,cuda,AMP BF16,forward,1,10352,10.7955
+E4b,cuda,AMP BF16,forward,1,10428,10.9225
+E4b,cuda,AMP BF16,forward,1,10490,10.959
+E4b,cuda,AMP BF16,forward,1,10548,10.8086
+E4b,cuda,AMP BF16,forward,1,10607,10.9019
+E4b,cuda,AMP BF16,forward,1,10710,11.8074
+E4b,cuda,AMP BF16,forward,1,10784,10.794
+E4b,cuda,AMP BF16,forward,1,10913,10.8948
+E4b,cuda,AMP BF16,forward,1,11004,12.0403
+E4b,cuda,AMP BF16,forward,1,11070,11.135
+E4b,cuda,AMP BF16,forward,1,11155,12.2785
+E4b,cuda,AMP BF16,forward,1,11226,14.8287
+E4b,cuda,AMP BF16,forward,1,11280,10.9518
+E4b,cuda,AMP BF16,forward,1,11354,10.757
+E4b,cuda,AMP BF16,forward,1,11457,10.7566
+E4b,cuda,AMP BF16,forward,1,11505,10.743
+E4b,cuda,AMP BF16,forward,1,11572,10.7547
+E4b,cuda,AMP BF16,forward,1,11658,10.8265
+E4b,cuda,AMP BF16,forward,1,11723,10.8401
+E4b,cuda,AMP BF16,forward,1,11790,10.777
+E4b,cuda,AMP BF16,forward,1,11880,10.7556
+E4b,cuda,AMP BF16,forward,1,11974,10.7734
+E4b,cuda,AMP BF16,forward,1,12025,10.8124
+E4b,cuda,AMP BF16,forward,1,12101,10.9554
+E4b,cuda,AMP BF16,forward,1,12191,11.1164
+E4b,cuda,AMP BF16,forward,1,12294,10.8928
+E4b,cuda,AMP BF16,forward,1,12330,10.834
+E4b,cuda,AMP BF16,forward,2,10001,11.134
+E4b,cuda,AMP BF16,forward,2,10089,13.0005
+E4b,cuda,AMP BF16,forward,2,10146,12.9207
+E4b,cuda,AMP BF16,forward,2,10200,12.6861
+E4b,cuda,AMP BF16,forward,2,10270,12.3705
+E4b,cuda,AMP BF16,forward,2,10352,10.7423
+E4b,cuda,AMP BF16,forward,2,10428,11.0547
+E4b,cuda,AMP BF16,forward,2,10490,10.9107
+E4b,cuda,AMP BF16,forward,2,10548,11.2258
+E4b,cuda,AMP BF16,forward,2,10607,10.9768
+E4b,cuda,AMP BF16,forward,2,10710,10.7251
+E4b,cuda,AMP BF16,forward,2,10784,10.7794
+E4b,cuda,AMP BF16,forward,2,10913,12.9073
+E4b,cuda,AMP BF16,forward,2,11004,10.8466
+E4b,cuda,AMP BF16,forward,2,11070,10.8014
+E4b,cuda,AMP BF16,forward,2,11155,10.9234
+E4b,cuda,AMP BF16,forward,2,11226,10.7913
+E4b,cuda,AMP BF16,forward,2,11280,10.7984
+E4b,cuda,AMP BF16,forward,2,11354,11.2111
+E4b,cuda,AMP BF16,forward,2,11457,11.397
+E4b,cuda,AMP BF16,forward,2,11505,10.8063
+E4b,cuda,AMP BF16,forward,2,11572,10.8713
+E4b,cuda,AMP BF16,forward,2,11658,10.8258
+E4b,cuda,AMP BF16,forward,2,11723,10.7541
+E4b,cuda,AMP BF16,forward,2,11790,10.8747
+E4b,cuda,AMP BF16,forward,2,11880,10.8124
+E4b,cuda,AMP BF16,forward,2,11974,10.8023
+E4b,cuda,AMP BF16,forward,2,12025,10.9031
+E4b,cuda,AMP BF16,forward,2,12101,10.8257
+E4b,cuda,AMP BF16,forward,2,12191,10.8118
+E4b,cuda,AMP BF16,forward,2,12294,10.8631
+E4b,cuda,AMP BF16,forward,2,12330,10.7846
+E4b,cuda,AMP BF16,pipeline,1,10001,16.0692
+E4b,cuda,AMP BF16,pipeline,1,10089,16.2271
+E4b,cuda,AMP BF16,pipeline,1,10146,15.8361
+E4b,cuda,AMP BF16,pipeline,1,10200,15.971
+E4b,cuda,AMP BF16,pipeline,1,10270,15.9673
+E4b,cuda,AMP BF16,pipeline,1,10352,18.7512
+E4b,cuda,AMP BF16,pipeline,1,10428,15.8149
+E4b,cuda,AMP BF16,pipeline,1,10490,18.783
+E4b,cuda,AMP BF16,pipeline,1,10548,15.8123
+E4b,cuda,AMP BF16,pipeline,1,10607,15.9463
+E4b,cuda,AMP BF16,pipeline,1,10710,16.1776
+E4b,cuda,AMP BF16,pipeline,1,10784,16.5917
+E4b,cuda,AMP BF16,pipeline,1,10913,17.1568
+E4b,cuda,AMP BF16,pipeline,1,11004,16.5595
+E4b,cuda,AMP BF16,pipeline,1,11070,18.2285
+E4b,cuda,AMP BF16,pipeline,1,11155,15.8398
+E4b,cuda,AMP BF16,pipeline,1,11226,15.6162
+E4b,cuda,AMP BF16,pipeline,1,11280,16.2309
+E4b,cuda,AMP BF16,pipeline,1,11354,18.761
+E4b,cuda,AMP BF16,pipeline,1,11457,16.3638
+E4b,cuda,AMP BF16,pipeline,1,11505,17.1588
+E4b,cuda,AMP BF16,pipeline,1,11572,16.2952
+E4b,cuda,AMP BF16,pipeline,1,11658,15.9163
+E4b,cuda,AMP BF16,pipeline,1,11723,16.0371
+E4b,cuda,AMP BF16,pipeline,1,11790,18.3876
+E4b,cuda,AMP BF16,pipeline,1,11880,15.9121
+E4b,cuda,AMP BF16,pipeline,1,11974,15.7176
+E4b,cuda,AMP BF16,pipeline,1,12025,15.56
+E4b,cuda,AMP BF16,pipeline,1,12101,18.4075
+E4b,cuda,AMP BF16,pipeline,1,12191,16.2445
+E4b,cuda,AMP BF16,pipeline,1,12294,16.4854
+E4b,cuda,AMP BF16,pipeline,1,12330,15.8658
+E4b,cuda,AMP BF16,pipeline,2,10001,16.095
+E4b,cuda,AMP BF16,pipeline,2,10089,18.9418
+E4b,cuda,AMP BF16,pipeline,2,10146,16.6365
+E4b,cuda,AMP BF16,pipeline,2,10200,17.952
+E4b,cuda,AMP BF16,pipeline,2,10270,16.3242
+E4b,cuda,AMP BF16,pipeline,2,10352,15.9842
+E4b,cuda,AMP BF16,pipeline,2,10428,17.7688
+E4b,cuda,AMP BF16,pipeline,2,10490,15.7533
+E4b,cuda,AMP BF16,pipeline,2,10548,16.161
+E4b,cuda,AMP BF16,pipeline,2,10607,16.324
+E4b,cuda,AMP BF16,pipeline,2,10710,16.3423
+E4b,cuda,AMP BF16,pipeline,2,10784,18.4786
+E4b,cuda,AMP BF16,pipeline,2,10913,16.2929
+E4b,cuda,AMP BF16,pipeline,2,11004,16.2154
+E4b,cuda,AMP BF16,pipeline,2,11070,17.6343
+E4b,cuda,AMP BF16,pipeline,2,11155,15.5426
+E4b,cuda,AMP BF16,pipeline,2,11226,18.1956
+E4b,cuda,AMP BF16,pipeline,2,11280,15.9945
+E4b,cuda,AMP BF16,pipeline,2,11354,16.2858
+E4b,cuda,AMP BF16,pipeline,2,11457,17.3344
+E4b,cuda,AMP BF16,pipeline,2,11505,18.5369
+E4b,cuda,AMP BF16,pipeline,2,11572,16.1859
+E4b,cuda,AMP BF16,pipeline,2,11658,15.9857
+E4b,cuda,AMP BF16,pipeline,2,11723,16.5483
+E4b,cuda,AMP BF16,pipeline,2,11790,17.8575
+E4b,cuda,AMP BF16,pipeline,2,11880,15.9224
+E4b,cuda,AMP BF16,pipeline,2,11974,15.7917
+E4b,cuda,AMP BF16,pipeline,2,12025,15.4041
+E4b,cuda,AMP BF16,pipeline,2,12101,18.1631
+E4b,cuda,AMP BF16,pipeline,2,12191,15.8965
+E4b,cuda,AMP BF16,pipeline,2,12294,15.8824
+E4b,cuda,AMP BF16,pipeline,2,12330,18.3223

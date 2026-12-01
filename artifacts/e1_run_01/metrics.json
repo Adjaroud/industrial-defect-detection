@@ -1,0 +1,57 @@
+{
+  "experiment": "E1",
+  "checkpoint": "best.pt",
+  "best_epoch": 3,
+  "best_history_image_ap": 0.6711205065551493,
+  "validation_images": 466,
+  "validation_valid_pixels": 67820035,
+  "validation_positive_pixels": 150225,
+  "validation_bce": 0.008623340233919873,
+  "image_threshold": 0.4365619719028473,
+  "pixel_threshold": 0.04418331757187843,
+  "false_positive_budget": 0.05,
+  "pixel_ap_method": "exact float32 sigmoid scores; negative counts at distinct positive thresholds",
+  "image": {
+    "confusion_matrix": [
+      [
+        404,
+        13
+      ],
+      [
+        12,
+        37
+      ]
+    ],
+    "precision": 0.74,
+    "recall": 0.7551020408163265,
+    "f1": 0.7474747474747475,
+    "false_positive_rate": 0.03117505995203837,
+    "average_precision": 0.6711205065551493
+  },
+  "pixel": {
+    "precision": 0.3088202324387263,
+    "recall": 0.5685005824596439,
+    "dice": 0.40022869407715145,
+    "iou": 0.2501786927890136,
+    "average_precision": 0.3888337380773734,
+    "mean_positive_dice": 0.4424672978778079
+  },
+  "examples": {
+    "TP": [
+      "10028",
+      "10266"
+    ],
+    "FP": [
+      "10046",
+      "10146"
+    ],
+    "FN": [
+      "11957",
+      "10273"
+    ]
+  },
+  "evaluation_seconds": 15.003439199994318,
+  "total_epoch_seconds": 398.77616510004736,
+  "peak_allocated_mib": 560.40576171875,
+  "peak_reserved_mib": 616.0
+}

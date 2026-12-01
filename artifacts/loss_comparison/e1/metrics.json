@@ -1,0 +1,60 @@
+{
+  "experiment": "E1",
+  "loss_name": "masked_BCEWithLogits",
+  "evaluation_amp": true,
+  "epoch_budget": 15,
+  "checkpoint": "best.pt",
+  "best_epoch": 15,
+  "best_history_image_ap": 0.8989501153218009,
+  "validation_images": 466,
+  "validation_valid_pixels": 67820035,
+  "validation_positive_pixels": 150225,
+  "validation_loss": 0.005426826788410952,
+  "image_threshold": 0.523603081703186,
+  "pixel_threshold": 0.2603894770145416,
+  "false_positive_budget": 0.05,
+  "pixel_ap_method": "exact float32 sigmoid scores; negative counts at distinct positive thresholds",
+  "image": {
+    "confusion_matrix": [
+      [
+        402,
+        15
+      ],
+      [
+        6,
+        43
+      ]
+    ],
+    "precision": 0.7413793103448276,
+    "recall": 0.8775510204081632,
+    "f1": 0.8037383177570093,
+    "false_positive_rate": 0.03597122302158273,
+    "average_precision": 0.898950115321801
+  },
+  "pixel": {
+    "precision": 0.6420186239463348,
+    "recall": 0.581028457314029,
+    "dice": 0.6100028303963603,
+    "iou": 0.4388518507345621,
+    "average_precision": 0.6321791051081369,
+    "mean_positive_dice": 0.5508866187276635
+  },
+  "examples": {
+    "TP": [
+      "11506",
+      "12179"
+    ],
+    "FP": [
+      "10071",
+      "12074"
+    ],
+    "FN": [
+      "10743",
+      "11957"
+    ]
+  },
+  "evaluation_seconds": 15.163945999986026,
+  "total_epoch_seconds": 1192.2481790002203,
+  "peak_allocated_mib": 560.40576171875,
+  "peak_reserved_mib": 616.0
+}

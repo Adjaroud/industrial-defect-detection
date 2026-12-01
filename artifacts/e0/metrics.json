@@ -1,0 +1,204 @@
+{
+  "experiment": "E0",
+  "manifest_sha256": "31d51c549418c57446ba01e5bc96cf5874f199a3df0369df46dbfaab1e86037e",
+  "train_images": 1865,
+  "validation_images": 466,
+  "false_positive_budget": 0.05,
+  "selected_kernels": [
+    31
+  ],
+  "validation": {
+    "image_threshold": 0.9098039215686274,
+    "pixel_threshold": 0.21176470588235294,
+    "image": {
+      "confusion_matrix": [
+        [
+          398,
+          19
+        ],
+        [
+          42,
+          7
+        ]
+      ],
+      "precision": 0.2692307692307692,
+      "recall": 0.14285714285714285,
+      "f1": 0.18666666666666668,
+      "false_positive_rate": 0.045563549160671464,
+      "average_precision": 0.2515575725576543
+    },
+    "pixel": {
+      "precision": 0.05094308128859957,
+      "recall": 0.24379430853719422,
+      "dice": 0.08427592634140449,
+      "iou": 0.04399168309267874,
+      "average_precision": 0.074729493227528,
+      "mean_positive_dice": 0.2759845764851147
+    }
+  },
+  "kernel_study": [
+    {
+      "kernels": [
+        7
+      ],
+      "train_image_ap": 0.1683172557975772,
+      "train_pixel_ap": 0.04468359674398359,
+      "validation": {
+        "image_threshold": 0.8705882352941177,
+        "pixel_threshold": 0.13725490196078433,
+        "image": {
+          "confusion_matrix": [
+            [
+              398,
+              19
+            ],
+            [
+              47,
+              2
+            ]
+          ],
+          "precision": 0.09523809523809523,
+          "recall": 0.04081632653061224,
+          "f1": 0.05714285714285714,
+          "false_positive_rate": 0.045563549160671464,
+          "average_precision": 0.15092749620107793
+        },
+        "pixel": {
+          "precision": 0.035273875496934004,
+          "recall": 0.1217307372274921,
+          "dice": 0.054697945424689004,
+          "iou": 0.02811797031522202,
+          "average_precision": 0.027091314070412417,
+          "mean_positive_dice": 0.18670866067952144
+        }
+      }
+    },
+    {
+      "kernels": [
+        15
+      ],
+      "train_image_ap": 0.2091032314012789,
+      "train_pixel_ap": 0.09803351110949922,
+      "validation": {
+        "image_threshold": 0.8941176470588236,
+        "pixel_threshold": 0.17254901960784313,
+        "image": {
+          "confusion_matrix": [
+            [
+              397,
+              20
+            ],
+            [
+              44,
+              5
+            ]
+          ],
+          "precision": 0.2,
+          "recall": 0.10204081632653061,
+          "f1": 0.13513513513513514,
+          "false_positive_rate": 0.047961630695443645,
+          "average_precision": 0.17847370594213482
+        },
+        "pixel": {
+          "precision": 0.05213421799576953,
+          "recall": 0.19195872857380597,
+          "dice": 0.08199842184956388,
+          "iou": 0.04275200958313937,
+          "average_precision": 0.058137541258819606,
+          "mean_positive_dice": 0.25470173321276995
+        }
+      }
+    },
+    {
+      "kernels": [
+        31
+      ],
+      "train_image_ap": 0.26493327787746074,
+      "train_pixel_ap": 0.1330423699245978,
+      "validation": {
+        "image_threshold": 0.9098039215686274,
+        "pixel_threshold": 0.21176470588235294,
+        "image": {
+          "confusion_matrix": [
+            [
+              398,
+              19
+            ],
+            [
+              42,
+              7
+            ]
+          ],
+          "precision": 0.2692307692307692,
+          "recall": 0.14285714285714285,
+          "f1": 0.18666666666666668,
+          "false_positive_rate": 0.045563549160671464,
+          "average_precision": 0.2515575725576543
+        },
+        "pixel": {
+          "precision": 0.05094308128859957,
+          "recall": 0.24379430853719422,
+          "dice": 0.08427592634140449,
+          "iou": 0.04399168309267874,
+          "average_precision": 0.074729493227528,
+          "mean_positive_dice": 0.2759845764851147
+        }
+      }
+    },
+    {
+      "kernels": [
+        7,
+        15,
+        31
+      ],
+      "train_image_ap": 0.26493327787746074,
+      "train_pixel_ap": 0.1330423699245978,
+      "validation": {
+        "image_threshold": 0.9098039215686274,
+        "pixel_threshold": 0.21176470588235294,
+        "image": {
+          "confusion_matrix": [
+            [
+              398,
+              19
+            ],
+            [
+              42,
+              7
+            ]
+          ],
+          "precision": 0.2692307692307692,
+          "recall": 0.14285714285714285,
+          "f1": 0.18666666666666668,
+          "false_positive_rate": 0.045563549160671464,
+          "average_precision": 0.2515575725576543
+        },
+        "pixel": {
+          "precision": 0.05094308128859957,
+          "recall": 0.24379430853719422,
+          "dice": 0.08427592634140449,
+          "iou": 0.04399168309267874,
+          "average_precision": 0.074729493227528,
+          "mean_positive_dice": 0.2759845764851147
+        }
+      }
+    }
+  ],
+  "latency_cpu": {
+    "samples": 100,
+    "warmup": 10,
+    "mean_ms": 1.511825,
+    "median_ms": 1.1954500000000001,
+    "p95_ms": 2.47979,
+    "includes": "RGB to grayscale, morphology, fixed scaling and native max; images preloaded",
+    "opencv_threads": 1,
+    "opencl": false
+  },
+  "environment": {
+    "python": "3.12.16",
+    "opencv": "4.13.0",
+    "numpy": "2.5.5",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel"
+  }
+}

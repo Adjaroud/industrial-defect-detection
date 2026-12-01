@@ -1,0 +1,57 @@
+Verifying the frozen manifest and official train pairs.
+Epoch 1/5
+  batch 100/933 | BCE 0.177916 | 8.2 s
+  batch 200/933 | BCE 0.120327 | 15.6 s
+  batch 300/933 | BCE 0.091895 | 23.0 s
+  batch 400/933 | BCE 0.074641 | 30.4 s
+  batch 500/933 | BCE 0.064953 | 37.8 s
+  batch 600/933 | BCE 0.058437 | 45.3 s
+  batch 700/933 | BCE 0.052694 | 52.8 s
+  batch 800/933 | BCE 0.048981 | 60.2 s
+  batch 900/933 | BCE 0.044879 | 67.6 s
+  train BCE 0.043851 | val BCE 0.012855 | val AP image 0.318207 | 79.4 s | peak 560.4 MiB
+Epoch 2/5
+  batch 100/933 | BCE 0.016338 | 7.7 s
+  batch 200/933 | BCE 0.012839 | 15.6 s
+  batch 300/933 | BCE 0.011697 | 23.2 s
+  batch 400/933 | BCE 0.014252 | 30.9 s
+  batch 500/933 | BCE 0.017371 | 38.4 s
+  batch 600/933 | BCE 0.017478 | 46.0 s
+  batch 700/933 | BCE 0.016716 | 53.5 s
+  batch 800/933 | BCE 0.016088 | 60.9 s
+  batch 900/933 | BCE 0.015751 | 68.4 s
+  train BCE 0.016109 | val BCE 0.009590 | val AP image 0.270452 | 79.9 s | peak 560.4 MiB
+Epoch 3/5
+  batch 100/933 | BCE 0.019302 | 7.6 s
+  batch 200/933 | BCE 0.014430 | 15.3 s
+  batch 300/933 | BCE 0.012458 | 23.2 s
+  batch 400/933 | BCE 0.012573 | 30.9 s
+  batch 500/933 | BCE 0.011976 | 38.8 s
+  batch 600/933 | BCE 0.012691 | 46.2 s
+  batch 700/933 | BCE 0.012102 | 53.7 s
+  batch 800/933 | BCE 0.012943 | 61.2 s
+  batch 900/933 | BCE 0.013457 | 68.7 s
+  train BCE 0.013370 | val BCE 0.008623 | val AP image 0.671121 | 80.2 s | peak 560.4 MiB
+Epoch 4/5
+  batch 100/933 | BCE 0.014845 | 7.5 s
+  batch 200/933 | BCE 0.011411 | 15.1 s
+  batch 300/933 | BCE 0.009201 | 22.7 s
+  batch 400/933 | BCE 0.010834 | 30.4 s
+  batch 500/933 | BCE 0.011428 | 37.9 s
+  batch 600/933 | BCE 0.012620 | 45.3 s
+  batch 700/933 | BCE 0.012534 | 52.9 s
+  batch 800/933 | BCE 0.012367 | 60.3 s
+  batch 900/933 | BCE 0.012139 | 67.8 s
+  train BCE 0.011925 | val BCE 0.008007 | val AP image 0.435851 | 79.4 s | peak 560.4 MiB
+Epoch 5/5
+  batch 100/933 | BCE 0.007074 | 7.4 s
+  batch 200/933 | BCE 0.014346 | 14.9 s
+  batch 300/933 | BCE 0.011710 | 22.5 s
+  batch 400/933 | BCE 0.012343 | 30.4 s
+  batch 500/933 | BCE 0.013974 | 37.9 s
+  batch 600/933 | BCE 0.012279 | 45.3 s
+  batch 700/933 | BCE 0.013351 | 52.7 s
+  batch 800/933 | BCE 0.012830 | 60.7 s
+  batch 900/933 | BCE 0.012365 | 68.3 s
+  train BCE 0.012202 | val BCE 0.007970 | val AP image 0.599199 | 79.9 s | peak 560.4 MiB
+Best epoch 3 | AP image 0.671121 | AP pixel 0.388834

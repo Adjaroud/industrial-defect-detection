@@ -1,0 +1,17 @@
+* text=auto eol=lf
+
+# Byte-for-byte evidence and source files covered by the final protocol.
+/artifacts/** -text !eol
+/scripts/evaluate_final.py -text !eol
+/scripts/final_evaluation_figures.py -text !eol
+/scripts/audit_dataset.py -text !eol
+/scripts/benchmark_inference.py -text !eol
+/defectvision/final_evaluation.py -text !eol
+/defectvision/metrics.py -text !eol
+/defectvision/robustness.py -text !eol
+/defectvision/evaluation.py -text !eol
+/defectvision/baseline.py -text !eol
+/defectvision/data.py -text !eol
+/defectvision/integrity.py -text !eol
+/defectvision/models/unet.py -text !eol
+/defectvision/models/resnet_unet.py -text !eol

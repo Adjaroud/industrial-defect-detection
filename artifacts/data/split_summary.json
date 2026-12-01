@@ -1,0 +1,19 @@
+{
+  "source": "official train only",
+  "seed": 42,
+  "requested_validation_fraction": 0.2,
+  "manifest_sha256": "31d51c549418c57446ba01e5bc96cf5874f199a3df0369df46dbfaab1e86037e",
+  "supplied_groups_sha256": null,
+  "groups": 2331,
+  "groups_with_multiple_images": 0,
+  "train": {
+    "total": 1865,
+    "positive": 197,
+    "negative": 1668
+  },
+  "validation": {
+    "total": 466,
+    "positive": 49,
+    "negative": 417
+  }
+}

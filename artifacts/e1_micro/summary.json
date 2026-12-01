@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "images": [
+    "10345",
+    "11884",
+    "11573",
+    "11088",
+    "10000",
+    "10002"
+  ],
+  "positives": 4,
+  "initial": {
+    "epoch": 0,
+    "bce": 0.6827820696067453,
+    "image_ap": 1.0,
+    "pixel_ap": 0.026461821665915142,
+    "mean_positive_dice": 0.07277985331237254,
+    "pixel_threshold": 0.6034061908721924
+  },
+  "final": {
+    "epoch": 50,
+    "bce": 0.07865745039357955,
+    "image_ap": 1.0,
+    "pixel_ap": 0.6363694341455893,
+    "mean_positive_dice": 0.712662903997579,
+    "pixel_threshold": 0.1672186702489853
+  },
+  "batch_ms_mean_after_first_epoch": 75.02125442181682,
+  "peak_allocated_mib": 557.06201171875,
+  "peak_reserved_mib": 598.0
+}

@@ -1,0 +1,16 @@
+Opening the official test after verifying manifest 0f88f7c1f4b4040c7b7d99d2ed71f54449056308ca1ea1f5e2ec6a142f913249.
+Audit: 1004 pairs, 110 positive, 0 exact cross-split duplicate groups.
+E0: AP image 0.203912, AP pixel 0.118325, 12.3 s
+E1-42: AP image 0.897308, AP pixel 0.691352, 32.7 s
+E1-123: AP image 0.879781, AP pixel 0.595638, 28.1 s
+E1-2026: AP image 0.895425, AP pixel 0.662494, 29.2 s
+E2-42: AP image 0.639287, AP pixel 0.074531, 26.3 s
+E3-42: AP image 0.764527, AP pixel 0.494624, 29.0 s
+E4a-42: AP image 0.862508, AP pixel 0.642039, 22.4 s
+E4a-123: AP image 0.809928, AP pixel 0.472385, 22.0 s
+E4a-2026: AP image 0.800662, AP pixel 0.511218, 21.0 s
+E4b-42: AP image 0.889124, AP pixel 0.642632, 22.6 s
+E4b-123: AP image 0.889846, AP pixel 0.607398, 22.7 s
+E4b-2026: AP image 0.910780, AP pixel 0.693429, 22.1 s
+E5a-42: AP image 0.899719, AP pixel 0.606258, 31.0 s
+E5b-42: AP image 0.855961, AP pixel 0.632527, 21.9 s

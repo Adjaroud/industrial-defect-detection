@@ -1,0 +1,70 @@
+[
+  {
+    "model": "E1",
+    "amp_mode": "FP16",
+    "image_threshold": 0.523603081703186,
+    "amp_image_ap": 0.898950115321801,
+    "fp32_image_ap": 0.898950115321801,
+    "fp32_minus_amp_ap": 0.0,
+    "different_decisions": 1,
+    "amp_to_fp32_negative": 1,
+    "amp_to_fp32_positive": 0,
+    "changed_ids": [
+      "11658"
+    ],
+    "amp_confusion": [
+      [
+        402,
+        15
+      ],
+      [
+        6,
+        43
+      ]
+    ],
+    "fp32_confusion": [
+      [
+        402,
+        15
+      ],
+      [
+        7,
+        42
+      ]
+    ]
+  },
+  {
+    "model": "E4b",
+    "amp_mode": "BF16",
+    "image_threshold": 0.44167301058769226,
+    "amp_image_ap": 0.9080802766248282,
+    "fp32_image_ap": 0.9079712928449764,
+    "fp32_minus_amp_ap": -0.00010898377985180119,
+    "different_decisions": 1,
+    "amp_to_fp32_negative": 1,
+    "amp_to_fp32_positive": 0,
+    "changed_ids": [
+      "10090"
+    ],
+    "amp_confusion": [
+      [
+        404,
+        13
+      ],
+      [
+        5,
+        44
+      ]
+    ],
+    "fp32_confusion": [
+      [
+        404,
+        13
+      ],
+      [
+        6,
+        43
+      ]
+    ]
+  }
+]

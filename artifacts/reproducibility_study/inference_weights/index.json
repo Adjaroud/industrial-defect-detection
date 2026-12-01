@@ -1,0 +1,21 @@
+{
+  "local_best_and_last_count": 18,
+  "models": {
+    "E1": {
+      "seed": 42,
+      "epoch": 15,
+      "source": "artifacts/loss_comparison/e1/best.pt",
+      "weights": "e1_seed42.pt",
+      "sha256": "bb4d69ef7afb482a036426cabc877094db57dc81ea9cf8dd3eb791656dd6e67f",
+      "bytes": 7792367
+    },
+    "E4b": {
+      "seed": 42,
+      "epoch": 9,
+      "source": "artifacts/transfer_learning/e4b/best.pt",
+      "weights": "e4b_seed42.pt",
+      "sha256": "ebe07fd4ad135cd006d5e3b0c3223727de5860e5eb46fe596d48e9f75cb37cf7",
+      "bytes": 57060403
+    }
+  }
+}

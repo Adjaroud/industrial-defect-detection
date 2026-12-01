@@ -1,0 +1,100 @@
+{
+  "manifest_sha256": "31d51c549418c57446ba01e5bc96cf5874f199a3df0369df46dbfaab1e86037e",
+  "e0_bytes_verified": true,
+  "historical_e1_artifacts_verified": true,
+  "architecture_unchanged": true,
+  "pixel_evaluation_unchanged": true,
+  "validation_ids_and_labels_identical": true,
+  "evaluation_exports": [
+    {
+      "run": "artifacts/e1_run_01",
+      "ap_image": 0.6711205065551493,
+      "ap_pixel_from_pr": 0.3888337380773734,
+      "confusion": [
+        [
+          404,
+          13
+        ],
+        [
+          12,
+          37
+        ]
+      ]
+    },
+    {
+      "run": "artifacts/loss_comparison/e1",
+      "ap_image": 0.8989501153218009,
+      "ap_pixel_from_pr": 0.6321791051081369,
+      "confusion": [
+        [
+          402,
+          15
+        ],
+        [
+          6,
+          43
+        ]
+      ]
+    },
+    {
+      "run": "artifacts/loss_comparison/e2/at_05",
+      "ap_image": 0.6834657785668998,
+      "ap_pixel_from_pr": 0.2178748429898823,
+      "confusion": [
+        [
+          402,
+          15
+        ],
+        [
+          19,
+          30
+        ]
+      ]
+    },
+    {
+      "run": "artifacts/loss_comparison/e2",
+      "ap_image": 0.7124814541311202,
+      "ap_pixel_from_pr": 0.07468309404748381,
+      "confusion": [
+        [
+          401,
+          16
+        ],
+        [
+          17,
+          32
+        ]
+      ]
+    },
+    {
+      "run": "artifacts/loss_comparison/e3/at_05",
+      "ap_image": 0.4853997103540306,
+      "ap_pixel_from_pr": 0.3787967567006828,
+      "confusion": [
+        [
+          417,
+          0
+        ],
+        [
+          49,
+          0
+        ]
+      ]
+    },
+    {
+      "run": "artifacts/loss_comparison/e3",
+      "ap_image": 0.7861740632465437,
+      "ap_pixel_from_pr": 0.504592791895812,
+      "confusion": [
+        [
+          408,
+          9
+        ],
+        [
+          7,
+          42
+        ]
+      ]
+    }
+  ]
+}

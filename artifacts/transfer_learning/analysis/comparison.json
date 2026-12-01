@@ -1,0 +1,374 @@
+{
+  "manifest_sha256": "31d51c549418c57446ba01e5bc96cf5874f199a3df0369df46dbfaab1e86037e",
+  "validation_images": 466,
+  "train_positive_area_quartiles": [
+    0.006858348720654181,
+    0.016719318911972585,
+    0.036150994270306706
+  ],
+  "controls": {
+    "architecture_signatures_equal": true,
+    "training_order_verified_against_e2": true,
+    "decoder_sha256": "1a2934757d0fed7c34a33ddc43fead903592d3bb63032f6ff59953e458fb4d10",
+    "encoder_sha256": {
+      "E4a": "deaac6af6d837b8b8d222ab7dd19d00836e8a7365290ba554a54c29b7e6ddcce",
+      "E4b": "c6fc025cae67cee295fa18eff0998f3ae5f0e7a7d662ca38ab7be77ad49665c9"
+    },
+    "trained_batchnorm_updates": {
+      "E4a": 13995,
+      "E4b": 13995
+    },
+    "imagenet": {
+      "weights": "IMAGENET1K_V1",
+      "source_url": "https://download.pytorch.org/models/resnet18-f37072fd.pth",
+      "file_sha256": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+      "encoder_tensors_verified": 100
+    }
+  },
+  "results": [
+    {
+      "experiment": "E0",
+      "trainable_parameters": 0,
+      "epochs": 0,
+      "best_epoch": null,
+      "evaluation_dtype": "CPU OpenCV",
+      "image_ap": 0.2515575725576543,
+      "image_recall": 0.14285714285714285,
+      "image_precision": 0.2692307692307692,
+      "image_fpr": 0.045563549160671464,
+      "image_f1": 0.18666666666666668,
+      "tn": 398,
+      "fp": 19,
+      "fn": 42,
+      "tp": 7,
+      "pixel_ap_exact": 0.074729493227528,
+      "pixel_precision": 0.05094308128859957,
+      "pixel_recall": 0.24379430853719422,
+      "pixel_dice": 0.08427592634140449,
+      "pixel_iou": 0.04399168309267874,
+      "pixel_positive_dice": 0.2759845764851147,
+      "image_threshold": 0.9098039215686274,
+      "pixel_threshold": 0.21176470588235294,
+      "mean_epoch_seconds": null,
+      "total_epoch_seconds": null,
+      "peak_allocated_mib": null,
+      "peak_reserved_mib": null,
+      "cpu_median_ms": 1.1954500000000001
+    },
+    {
+      "experiment": "E1",
+      "trainable_parameters": 1942577,
+      "epochs": 15,
+      "best_epoch": 15,
+      "evaluation_dtype": "torch.float16",
+      "image_ap": 0.898950115321801,
+      "image_recall": 0.8775510204081632,
+      "image_precision": 0.7413793103448276,
+      "image_fpr": 0.03597122302158273,
+      "image_f1": 0.8037383177570093,
+      "tn": 402,
+      "fp": 15,
+      "fn": 6,
+      "tp": 43,
+      "pixel_ap_exact": 0.6321791051081369,
+      "pixel_precision": 0.6420186239463348,
+      "pixel_recall": 0.581028457314029,
+      "pixel_dice": 0.6100028303963603,
+      "pixel_iou": 0.4388518507345621,
+      "pixel_positive_dice": 0.5508866187276635,
+      "image_threshold": 0.523603081703186,
+      "pixel_threshold": 0.2603894770145416,
+      "mean_epoch_seconds": 79.48321193334802,
+      "total_epoch_seconds": 1192.2481790002203,
+      "peak_allocated_mib": 560.40576171875,
+      "peak_reserved_mib": 616.0,
+      "cpu_median_ms": null
+    },
+    {
+      "experiment": "E2",
+      "trainable_parameters": 1942577,
+      "epochs": 15,
+      "best_epoch": 15,
+      "evaluation_dtype": "torch.float16",
+      "image_ap": 0.7124814541311202,
+      "image_recall": 0.6530612244897959,
+      "image_precision": 0.6666666666666666,
+      "image_fpr": 0.03836930455635491,
+      "image_f1": 0.6597938144329897,
+      "tn": 401,
+      "fp": 16,
+      "fn": 17,
+      "tp": 32,
+      "pixel_ap_exact": 0.07468309404748381,
+      "pixel_precision": 0.03596663104144401,
+      "pixel_recall": 0.2580662339823598,
+      "pixel_dice": 0.06313425556117393,
+      "pixel_iou": 0.032596092807385575,
+      "pixel_positive_dice": 0.2857969025211372,
+      "image_threshold": 1.1102353028036305e-06,
+      "pixel_threshold": 4.618434346070899e-08,
+      "mean_epoch_seconds": 79.2949453199942,
+      "total_epoch_seconds": 1189.424179799913,
+      "peak_allocated_mib": 560.40576171875,
+      "peak_reserved_mib": 618.0,
+      "cpu_median_ms": null
+    },
+    {
+      "experiment": "E3",
+      "trainable_parameters": 1942577,
+      "epochs": 15,
+      "best_epoch": 15,
+      "evaluation_dtype": "torch.float16",
+      "image_ap": 0.7861740632465438,
+      "image_recall": 0.8571428571428571,
+      "image_precision": 0.8235294117647058,
+      "image_fpr": 0.02158273381294964,
+      "image_f1": 0.84,
+      "tn": 408,
+      "fp": 9,
+      "fn": 7,
+      "tp": 42,
+      "pixel_ap_exact": 0.504592791895812,
+      "pixel_precision": 0.5597217215773916,
+      "pixel_recall": 0.5168181061740722,
+      "pixel_dice": 0.5374149895305173,
+      "pixel_iou": 0.3674418824776617,
+      "pixel_positive_dice": 0.4712098704245202,
+      "image_threshold": 0.48334360122680664,
+      "pixel_threshold": 0.39671069383621216,
+      "mean_epoch_seconds": 78.45953576666071,
+      "total_epoch_seconds": 1176.8930364999105,
+      "peak_allocated_mib": 560.40576171875,
+      "peak_reserved_mib": 618.0,
+      "cpu_median_ms": null
+    },
+    {
+      "experiment": "E4a",
+      "trainable_parameters": 14241713,
+      "epochs": 15,
+      "best_epoch": 15,
+      "evaluation_dtype": "torch.bfloat16",
+      "image_ap": 0.8491403571142041,
+      "image_recall": 0.8163265306122449,
+      "image_precision": 0.6779661016949152,
+      "image_fpr": 0.045563549160671464,
+      "image_f1": 0.7407407407407407,
+      "tn": 398,
+      "fp": 19,
+      "fn": 9,
+      "tp": 40,
+      "pixel_ap_exact": 0.5995747807885969,
+      "pixel_precision": 0.4999499364984006,
+      "pixel_recall": 0.6315193875852887,
+      "pixel_dice": 0.558085086357005,
+      "pixel_iou": 0.38704439566895404,
+      "pixel_positive_dice": 0.520771253648192,
+      "image_threshold": 0.7170118689537048,
+      "pixel_threshold": 0.4007493853569031,
+      "mean_epoch_seconds": 79.46776299999716,
+      "total_epoch_seconds": 1192.0164449999575,
+      "peak_allocated_mib": 583.23974609375,
+      "peak_reserved_mib": 654.0,
+      "cpu_median_ms": null
+    },
+    {
+      "experiment": "E4b",
+      "trainable_parameters": 14241713,
+      "epochs": 15,
+      "best_epoch": 9,
+      "evaluation_dtype": "torch.bfloat16",
+      "image_ap": 0.9080802766248282,
+      "image_recall": 0.8979591836734694,
+      "image_precision": 0.7719298245614035,
+      "image_fpr": 0.03117505995203837,
+      "image_f1": 0.8301886792452831,
+      "tn": 404,
+      "fp": 13,
+      "fn": 5,
+      "tp": 44,
+      "pixel_ap_exact": 0.6156527436007467,
+      "pixel_precision": 0.6867984768112809,
+      "pixel_recall": 0.549868530537527,
+      "pixel_dice": 0.6107527199730868,
+      "pixel_iou": 0.4396285159264483,
+      "pixel_positive_dice": 0.5738440921842266,
+      "image_threshold": 0.44167301058769226,
+      "pixel_threshold": 0.2240554392337799,
+      "mean_epoch_seconds": 77.55879646000297,
+      "total_epoch_seconds": 1163.3819469000446,
+      "peak_allocated_mib": 583.23974609375,
+      "peak_reserved_mib": 654.0,
+      "cpu_median_ms": null
+    }
+  ],
+  "recall_by_size": [
+    {
+      "experiment": "E0",
+      "defect_size": "Q1",
+      "positives": 16,
+      "detected": 0,
+      "recall": 0.0
+    },
+    {
+      "experiment": "E0",
+      "defect_size": "Q2",
+      "positives": 15,
+      "detected": 6,
+      "recall": 0.4
+    },
+    {
+      "experiment": "E0",
+      "defect_size": "Q3",
+      "positives": 9,
+      "detected": 1,
+      "recall": 0.1111111111111111
+    },
+    {
+      "experiment": "E0",
+      "defect_size": "Q4",
+      "positives": 9,
+      "detected": 0,
+      "recall": 0.0
+    },
+    {
+      "experiment": "E1",
+      "defect_size": "Q1",
+      "positives": 16,
+      "detected": 14,
+      "recall": 0.875
+    },
+    {
+      "experiment": "E1",
+      "defect_size": "Q2",
+      "positives": 15,
+      "detected": 14,
+      "recall": 0.9333333333333333
+    },
+    {
+      "experiment": "E1",
+      "defect_size": "Q3",
+      "positives": 9,
+      "detected": 7,
+      "recall": 0.7777777777777778
+    },
+    {
+      "experiment": "E1",
+      "defect_size": "Q4",
+      "positives": 9,
+      "detected": 8,
+      "recall": 0.8888888888888888
+    },
+    {
+      "experiment": "E2",
+      "defect_size": "Q1",
+      "positives": 16,
+      "detected": 8,
+      "recall": 0.5
+    },
+    {
+      "experiment": "E2",
+      "defect_size": "Q2",
+      "positives": 15,
+      "detected": 13,
+      "recall": 0.8666666666666667
+    },
+    {
+      "experiment": "E2",
+      "defect_size": "Q3",
+      "positives": 9,
+      "detected": 5,
+      "recall": 0.5555555555555556
+    },
+    {
+      "experiment": "E2",
+      "defect_size": "Q4",
+      "positives": 9,
+      "detected": 6,
+      "recall": 0.6666666666666666
+    },
+    {
+      "experiment": "E3",
+      "defect_size": "Q1",
+      "positives": 16,
+      "detected": 12,
+      "recall": 0.75
+    },
+    {
+      "experiment": "E3",
+      "defect_size": "Q2",
+      "positives": 15,
+      "detected": 14,
+      "recall": 0.9333333333333333
+    },
+    {
+      "experiment": "E3",
+      "defect_size": "Q3",
+      "positives": 9,
+      "detected": 8,
+      "recall": 0.8888888888888888
+    },
+    {
+      "experiment": "E3",
+      "defect_size": "Q4",
+      "positives": 9,
+      "detected": 8,
+      "recall": 0.8888888888888888
+    },
+    {
+      "experiment": "E4a",
+      "defect_size": "Q1",
+      "positives": 16,
+      "detected": 10,
+      "recall": 0.625
+    },
+    {
+      "experiment": "E4a",
+      "defect_size": "Q2",
+      "positives": 15,
+      "detected": 14,
+      "recall": 0.9333333333333333
+    },
+    {
+      "experiment": "E4a",
+      "defect_size": "Q3",
+      "positives": 9,
+      "detected": 8,
+      "recall": 0.8888888888888888
+    },
+    {
+      "experiment": "E4a",
+      "defect_size": "Q4",
+      "positives": 9,
+      "detected": 8,
+      "recall": 0.8888888888888888
+    },
+    {
+      "experiment": "E4b",
+      "defect_size": "Q1",
+      "positives": 16,
+      "detected": 14,
+      "recall": 0.875
+    },
+    {
+      "experiment": "E4b",
+      "defect_size": "Q2",
+      "positives": 15,
+      "detected": 14,
+      "recall": 0.9333333333333333
+    },
+    {
+      "experiment": "E4b",
+      "defect_size": "Q3",
+      "positives": 9,
+      "detected": 8,
+      "recall": 0.8888888888888888
+    },
+    {
+      "experiment": "E4b",
+      "defect_size": "Q4",
+      "positives": 9,
+      "detected": 8,
+      "recall": 0.8888888888888888
+    }
+  ]
+}

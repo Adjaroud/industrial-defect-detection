@@ -1,0 +1,36 @@
+{
+  "e4a": {
+    "best": {
+      "epoch": 15,
+      "best_epoch": 15,
+      "amp_scale": 4194304.0,
+      "optimizer_slots": 102,
+      "batch_norm_updates": 13995
+    },
+    "last": {
+      "epoch": 15,
+      "best_epoch": 15,
+      "amp_scale": 4194304.0,
+      "optimizer_slots": 102,
+      "batch_norm_updates": 13995
+    },
+    "cuda_cpu_numpy_python_loader_rng_replay": true
+  },
+  "e4b": {
+    "best": {
+      "epoch": 9,
+      "best_epoch": 9,
+      "amp_scale": 1048576.0,
+      "optimizer_slots": 102,
+      "batch_norm_updates": 8397
+    },
+    "last": {
+      "epoch": 15,
+      "best_epoch": 9,
+      "amp_scale": 4194304.0,
+      "optimizer_slots": 102,
+      "batch_norm_updates": 13995
+    },
+    "cuda_cpu_numpy_python_loader_rng_replay": true
+  }
+}
